@@ -16,3 +16,7 @@ _liam-planches/
 
 # Exports bruts de Photos (originaux lourds) - ne pas publier
 _exports-photos/
+
+# Originaux et fichiers de travail de la galerie Colette - ne pas publier
+ColetteWEB/
+_colette-planches/

@@ -703,6 +703,263 @@ const GALERIES = [
     ]
   },
   {
+    "id": "colette",
+    "type": "photo",
+    "fichier": "galerie-colette.html",
+    "etiquette": "Famille · Colette",
+    "titre": "Colette en photos",
+    "sousTitre": "Souvenirs de famille, voyages et petits bonheurs.",
+    "intro": "Ma conjointe Colette, des photos de famille d'autrefois jusqu'à aujourd'hui : en voyage, en montagne, au bord de la mer, dans la neige, à table avec les amis et la famille.",
+    "vignette": "colette/colette-32.jpg",
+    "photos": [
+      {
+        "fichier": "colette/colette-01.jpg",
+        "legende": "Portrait de famille",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-02.jpg",
+        "legende": "Un été d'autrefois",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-03.jpg",
+        "legende": "La famille Bétit, Victoriaville, 1985",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-04.jpg",
+        "legende": "La famille Bétit au lac, 1987",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-05.jpg",
+        "legende": "Colette et Gertrude",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-06.jpg",
+        "legende": "On déneige la patinoire sur le lac",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-07.jpg",
+        "legende": "Colette et Dooro font du mime",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-08.jpg",
+        "legende": "Deux amies, tout sourire",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-09.jpg",
+        "legende": "Fou rire avec un ami",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-10.jpg",
+        "legende": "Tous les deux devant le chalet",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-12.jpg",
+        "legende": "Avec le chat sur l'épaule",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-13.jpg",
+        "legende": "Colette et Serge",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-14.jpg",
+        "legende": "Le thé à la maison",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-15.jpg",
+        "legende": "Cache-cache derrière la chandelle",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-16.jpg",
+        "legende": "Rencontre avec un chevreuil",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-17.jpg",
+        "legende": "Une baignade",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-18.jpg",
+        "legende": "Au vernissage",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-19.jpg",
+        "legende": "À la piscine, avec le bébé",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-20.jpg",
+        "legende": "Taïchi à deux",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-21.jpg",
+        "legende": "Le foulard rouge",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-22.jpg",
+        "legende": "Avec le chat noir",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-23.jpg",
+        "legende": "Le gâteau d'anniversaire",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-24.jpg",
+        "legende": "Entre amies",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-25.jpg",
+        "legende": "En terrasse",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-26.jpg",
+        "legende": "Pause en montagne",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-27.jpg",
+        "legende": "Sur le sentier",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-28.jpg",
+        "legende": "Promenade dans la neige, à Noël",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-29.jpg",
+        "legende": "Une bonne tasse",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-30.jpg",
+        "legende": "Le cigare",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-31.jpg",
+        "legende": "Au chapeau de paille",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-32.jpg",
+        "legende": "Le banc aux tournesols",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-33.jpg",
+        "legende": "Sur les rochers",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-34.jpg",
+        "legende": "Tous les deux, au restaurant",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-35.jpg",
+        "legende": "Paris, au bord de la Seine",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-36.jpg",
+        "legende": "Devant les volets bleus",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-37.jpg",
+        "legende": "Une bougie allumée",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-38.jpg",
+        "legende": "La porte rose",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-39.jpg",
+        "legende": "Vue sur la mer",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-40.jpg",
+        "legende": "Anniversaire en famille",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-41.jpg",
+        "legende": "Le gâteau aux fraises",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-42.jpg",
+        "legende": "Face au rocher",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-43.jpg",
+        "legende": "Sur la patinoire",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-44.jpg",
+        "legende": "Promenade au soleil couchant",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-45.jpg",
+        "legende": "Fou rire au restaurant",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-46.jpg",
+        "legende": "Tous les deux sous la neige",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-47.jpg",
+        "legende": "Entre amies, à table",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-48.jpg",
+        "legende": "Deux amies au bord de l'eau",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-49.jpg",
+        "legende": "Face au large",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-50.jpg",
+        "legende": "Entre amis, dans le bois au printemps",
+        "description": ""
+      }
+    ]
+  },
+  {
     "id": "arbres-roches",
     "type": "creation",
     "fichier": "galerie-arbres-roches.html",
