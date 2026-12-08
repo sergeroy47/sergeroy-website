@@ -131,7 +131,7 @@
   <div class="header-actions">
     <a href="index.html" class="btn btn-retour">← Voir le site</a>
     <button class="btn btn-sauv" onclick="sauvegarder()">💾 Sauvegarder</button>
-    <button class="btn btn-export" onclick="exporterFichier()">⬇ Exporter contenu.js</button>
+    <button class="btn btn-export" onclick="exporterTout()">⬇ Exporter pour publier</button>
   </div>
 </header>
 
@@ -216,8 +216,8 @@
       <div id="galeries-liste"></div>
       <button class="btn-ajouter" onclick="ajouterGalerie()" style="margin-bottom:1.5rem">+ Créer une nouvelle galerie</button>
       <div style="margin-top:0.5rem">
-        <button class="btn btn-export" onclick="exporterGaleries()">⬇ Exporter galeries-contenu.js</button>
-        <p class="aide" style="margin-top:0.5rem">Remplacez le fichier <code>galeries-contenu.js</code> dans votre dossier de site.</p>
+        <button class="btn btn-export" onclick="exporterTout()">⬇ Exporter pour publier</button>
+        <p class="aide" style="margin-top:0.5rem">Ensuite, double-cliquez « Publier le site » dans le dossier du site.</p>
       </div>
 
     </div>
@@ -256,7 +256,7 @@
       <h2>COMMENT UTILISER CE PANNEAU</h2>
       <div style="line-height:2; color:var(--terre);">
         <p><strong>💾 Sauvegarder</strong> — Enregistre vos modifications dans le navigateur. Vos changements apparaissent immédiatement sur le site.</p><br>
-        <p><strong>⬇ Exporter contenu.js</strong> — Télécharge le fichier <code>contenu.js</code> mis à jour. Remplacez l'ancien fichier dans votre dossier de site par ce nouveau fichier. Utile si vous publiez le site en ligne.</p><br>
+        <p><strong>⬇ Exporter pour publier</strong> — Prépare toutes vos modifications (textes, photos, légendes des galeries). Ensuite, double-cliquez « Publier le site » dans le dossier du site et répondez « o » aux questions : le site est mis à jour en ligne.</p><br>
         <p><strong>Modifier dans TextEdit</strong> — Ouvrez le fichier <code>contenu.js</code> dans TextEdit. Faites vos modifications entre les guillemets. Sauvegardez. Rechargez le site dans Safari.</p><br>
         <p><strong>Ajouter une photo</strong> — Copiez votre fichier image (ex: <code>jardin.jpg</code>) dans le même dossier que <code>index.html</code>. Inscrivez le nom exact du fichier dans le champ correspondant ici.</p><br>
         <p><strong>Demander à Claude</strong> — Vous pouvez toujours envoyer un document Word à Claude et lui demander de l'ajouter au site automatiquement.</p>
@@ -269,11 +269,56 @@
 <script src="contenu.js"></script>
 <script src="galeries-contenu.js"></script>
 <script>
+  // ── OUTILS ───────────────────────────────────────────────
+  // Rend un texte sûr à placer dans un champ (guillemets, <, &)
+  function esc(t) {
+    return String(t ?? '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  }
+  // Empreinte d'un fichier de contenu : permet de savoir si contenu.js ou
+  // galeries-contenu.js a changé depuis la dernière sauvegarde du brouillon.
+  function empreinte(obj) {
+    const t = JSON.stringify(obj); let h = 0;
+    for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    return String(h);
+  }
+  // Brouillon local : utilisé seulement s'il a été fait à partir de la
+  // version actuelle du fichier. Sinon le fichier fait foi (le brouillon
+  // périmé est mis de côté), pour ne jamais effacer du contenu plus récent.
+  function lireBrouillon(cle, source) {
+    const s = localStorage.getItem(cle);
+    if (!s) return null;
+    if (localStorage.getItem(cle + '-empreinte') !== empreinte(source)) {
+      localStorage.setItem(cle + '-ancien', s);
+      localStorage.removeItem(cle);
+      try { PERIMES[cle] = JSON.parse(s); } catch(e) {}
+      return null;
+    }
+    return JSON.parse(s);
+  }
+  const PERIMES = {};
+  // Récupère les légendes et textes de photos d'un brouillon périmé,
+  // en les appliquant à la version actuelle (photo retrouvée par son fichier).
+  function recupererLegendes(photosFichier, photosBrouillon) {
+    let n = 0;
+    (photosFichier || []).forEach(p => {
+      const b = (photosBrouillon || []).find(x => x.fichier && x.fichier === p.fichier);
+      if (!b) return;
+      ['legende', 'description'].forEach(k => {
+        if (b[k] !== undefined && b[k] !== p[k]) { p[k] = b[k]; n++; }
+      });
+    });
+    return n;
+  }
+
   // ── DONNÉES ──────────────────────────────────────────────
   function getData() {
     try {
-      const s = localStorage.getItem('serge-roy-contenu');
-      return s ? JSON.parse(s) : JSON.parse(JSON.stringify(CONTENU));
+      const b = lireBrouillon('serge-roy-contenu', CONTENU);
+      if (b) return b;
+      const d = JSON.parse(JSON.stringify(CONTENU));
+      const vieux = PERIMES['serge-roy-contenu'];
+      if (vieux) recupererLegendes(d.photos, vieux.photos);
+      return d;
     } catch(e) { return JSON.parse(JSON.stringify(CONTENU)); }
   }
 
@@ -363,11 +408,11 @@
         <span class="carte-toggle">▼</span>
       </div>
       <div class="carte-corps">
-        <div class="champ"><label>Catégorie</label><input type="text" value="${t.categorie}" onchange="D.textes[${i}].categorie=this.value"></div>
-        <div class="champ"><label>Titre</label><input type="text" value="${t.titre}" onchange="D.textes[${i}].titre=this.value"></div>
+        <div class="champ"><label>Catégorie</label><input type="text" value="${esc(t.categorie)}" onchange="D.textes[${i}].categorie=this.value"></div>
+        <div class="champ"><label>Titre</label><input type="text" value="${esc(t.titre)}" onchange="D.textes[${i}].titre=this.value"></div>
         <div class="champ"><label>Extrait (résumé affiché sur la carte)</label><textarea rows="3" onchange="D.textes[${i}].extrait=this.value">${t.extrait}</textarea></div>
-        <div class="champ"><label>Date ou année</label><input type="text" value="${t.date}" onchange="D.textes[${i}].date=this.value"></div>
-        <div class="champ"><label>Lien vers la page complète (ex: mon-texte.html)</label><input type="text" value="${t.lien||''}" placeholder="Laissez vide si pas de page dédiée" onchange="D.textes[${i}].lien=this.value"></div>
+        <div class="champ"><label>Date ou année</label><input type="text" value="${esc(t.date)}" onchange="D.textes[${i}].date=this.value"></div>
+        <div class="champ"><label>Lien vers la page complète (ex: mon-texte.html)</label><input type="text" value="${esc(t.lien||'')}" placeholder="Laissez vide si pas de page dédiée" onchange="D.textes[${i}].lien=this.value"></div>
         <div class="carte-actions">
           <button class="btn-monter" onclick="deplacer('textes',${i},-1)">↑</button>
           <button class="btn-descendre" onclick="deplacer('textes',${i},1)">↓</button>
@@ -396,8 +441,8 @@
           <span class="carte-toggle">▼</span>
         </div>
         <div class="carte-corps">
-          <div class="champ"><label>Légende</label><input type="text" value="${p.legende}" onchange="D.photos[${i}].legende=this.value"></div>
-          <div class="champ"><label>Nom du fichier image</label><input type="text" value="${p.fichier||''}" placeholder="ex: jardin-mai.jpg" onchange="D.photos[${i}].fichier=this.value">
+          <div class="champ"><label>Légende</label><input type="text" value="${esc(p.legende)}" onchange="D.photos[${i}].legende=this.value"></div>
+          <div class="champ"><label>Nom du fichier image</label><input type="text" value="${esc(p.fichier||'')}" placeholder="ex: jardin-mai.jpg" onchange="D.photos[${i}].fichier=this.value">
             <p class="aide">Placez ce fichier dans le même dossier que index.html</p></div>
           <div class="champ"><label>Texte explicatif (s'ouvre en cliquant sur la légende)</label><textarea rows="4" onchange="D.photos[${i}].description=this.value" placeholder="Décrivez cette photo, son contexte, ce qu'elle évoque pour vous…">${(p.description||'').replace(/</g,'&lt;')}</textarea></div>
           <div class="carte-actions">
@@ -426,10 +471,10 @@
           <span class="carte-toggle">▼</span>
         </div>
         <div class="carte-corps">
-          <div class="champ"><label>Numéro (ex: PS — 004)</label><input type="text" value="${c.numero}" onchange="D.collages[${i}].numero=this.value"></div>
-          <div class="champ"><label>Titre du collage</label><input type="text" value="${c.titre}" onchange="D.collages[${i}].titre=this.value"></div>
-          <div class="champ"><label>Année approximative</label><input type="text" value="${c.annee}" onchange="D.collages[${i}].annee=this.value"></div>
-          <div class="champ"><label>Nom du fichier image</label><input type="text" value="${c.fichier||''}" placeholder="ex: collage-001.jpg" onchange="D.collages[${i}].fichier=this.value">
+          <div class="champ"><label>Numéro (ex: PS — 004)</label><input type="text" value="${esc(c.numero)}" onchange="D.collages[${i}].numero=this.value"></div>
+          <div class="champ"><label>Titre du collage</label><input type="text" value="${esc(c.titre)}" onchange="D.collages[${i}].titre=this.value"></div>
+          <div class="champ"><label>Année approximative</label><input type="text" value="${esc(c.annee)}" onchange="D.collages[${i}].annee=this.value"></div>
+          <div class="champ"><label>Nom du fichier image</label><input type="text" value="${esc(c.fichier||'')}" placeholder="ex: collage-001.jpg" onchange="D.collages[${i}].fichier=this.value">
             <p class="aide">Placez ce fichier dans le même dossier que index.html</p></div>
           <div class="champ"><label>Texte explicatif (s'ouvre en cliquant sur le titre)</label><textarea rows="5" onchange="D.collages[${i}].description=this.value" placeholder="Décrivez ce collage — son intention, sa genèse, ce qu'il dit de vous ou du monde…">${(c.description||'').replace(/</g,'&lt;')}</textarea></div>
           <div class="carte-actions">
@@ -460,12 +505,12 @@
           <span class="carte-toggle">▼</span>
         </div>
         <div class="carte-corps">
-          <div class="champ"><label>Catégorie</label><input type="text" value="${v.categorie}" onchange="D.videos[${i}].categorie=this.value"></div>
-          <div class="champ"><label>Titre</label><input type="text" value="${v.titre}" onchange="D.videos[${i}].titre=this.value"></div>
+          <div class="champ"><label>Catégorie</label><input type="text" value="${esc(v.categorie)}" onchange="D.videos[${i}].categorie=this.value"></div>
+          <div class="champ"><label>Titre</label><input type="text" value="${esc(v.titre)}" onchange="D.videos[${i}].titre=this.value"></div>
           <div class="champ"><label>Description (affichée sous le titre)</label><textarea rows="2" onchange="D.videos[${i}].description=this.value">${v.description}</textarea></div>
-          <div class="champ"><label>Date</label><input type="text" value="${v.date}" onchange="D.videos[${i}].date=this.value"></div>
+          <div class="champ"><label>Date</label><input type="text" value="${esc(v.date)}" onchange="D.videos[${i}].date=this.value"></div>
           <div class="champ"><label>Nom du fichier vidéo (.mp4)</label>
-            <input type="text" value="${v.fichier||''}" placeholder="ex: ma-video.mp4" onchange="D.videos[${i}].fichier=this.value">
+            <input type="text" value="${esc(v.fichier||'')}" placeholder="ex: ma-video.mp4" onchange="D.videos[${i}].fichier=this.value">
             <p class="aide">Placez ce fichier dans le même dossier que index.html</p></div>
           <div class="carte-actions">
             <button class="btn-monter" onclick="deplacer('videos',${i},-1)">↑</button>
@@ -526,6 +571,7 @@
   function sauvegarder() {
     collecterDonnees();
     localStorage.setItem('serge-roy-contenu', JSON.stringify(D));
+    localStorage.setItem('serge-roy-contenu-empreinte', empreinte(CONTENU));
     const notif = document.getElementById('notif');
     notif.style.opacity = '1';
     setTimeout(() => notif.style.opacity = '0', 2500);
@@ -567,9 +613,16 @@ const CONTENU = ${JSON.stringify(D, null, 2)};
 
   function getGaleries() {
     try {
-      const s = localStorage.getItem('serge-roy-galeries');
-      if (!s) return JSON.parse(JSON.stringify(GALERIES));
-      const local = JSON.parse(s);
+      const local = lireBrouillon('serge-roy-galeries', GALERIES);
+      if (!local) {
+        const g = JSON.parse(JSON.stringify(GALERIES));
+        const vieux = PERIMES['serge-roy-galeries'];
+        if (vieux) g.forEach(gal => {
+          const vg = vieux.find(x => x.id === gal.id);
+          if (vg) recupererLegendes(gal.photos, vg.photos);
+        });
+        return g;
+      }
       // Oct. 2026 : la galerie « Roches » a été réunie à « Arbres & roches »
       if (local.some(g => g.id === 'roches') && typeof GALERIES !== 'undefined') {
         const ref = GALERIES.find(g => g.id === 'arbres-roches');
@@ -601,6 +654,7 @@ const CONTENU = ${JSON.stringify(D, null, 2)};
 
   function sauverGaleries() {
     localStorage.setItem('serge-roy-galeries', JSON.stringify(G));
+    localStorage.setItem('serge-roy-galeries-empreinte', empreinte(GALERIES));
     const notif = document.getElementById('notif');
     notif.textContent = '✓ Galeries sauvegardées !';
     notif.style.opacity = '1';
@@ -632,23 +686,23 @@ const CONTENU = ${JSON.stringify(D, null, 2)};
         <div class="carte-corps">
 
           <div class="champ"><label>Titre de la galerie</label>
-            <input type="text" value="${g.titre}" onchange="G[${gi}].titre=this.value"></div>
+            <input type="text" value="${esc(g.titre)}" onchange="G[${gi}].titre=this.value"></div>
 
           <div class="champ"><label>Étiquette (ex: Nature · Mémoire)</label>
-            <input type="text" value="${g.etiquette||''}" onchange="G[${gi}].etiquette=this.value"></div>
+            <input type="text" value="${esc(g.etiquette||'')}" onchange="G[${gi}].etiquette=this.value"></div>
 
           <div class="champ"><label>Sous-titre</label>
-            <input type="text" value="${g.sousTitre||''}" onchange="G[${gi}].sousTitre=this.value"></div>
+            <input type="text" value="${esc(g.sousTitre||'')}" onchange="G[${gi}].sousTitre=this.value"></div>
 
           <div class="champ"><label>Texte d'introduction</label>
             <textarea rows="2" onchange="G[${gi}].intro=this.value">${g.intro||''}</textarea></div>
 
           <div class="champ"><label>Image de couverture (nom du fichier)</label>
-            <input type="text" value="${g.vignette||''}" placeholder="ex: ma-photo.jpg" onchange="G[${gi}].vignette=this.value">
+            <input type="text" value="${esc(g.vignette||'')}" placeholder="ex: ma-photo.jpg" onchange="G[${gi}].vignette=this.value">
             <p class="aide">Nom exact du fichier image à utiliser comme vignette dans la page des galeries</p></div>
 
           <div class="champ"><label>Nom du fichier HTML</label>
-            <input type="text" value="${g.fichier}" onchange="G[${gi}].fichier=this.value">
+            <input type="text" value="${esc(g.fichier)}" onchange="G[${gi}].fichier=this.value">
             <p class="aide">Ex: galerie-jardin.html — ce fichier doit exister dans votre dossier</p></div>
 
           <div style="margin-top:1.5rem;margin-bottom:0.5rem">
@@ -682,11 +736,11 @@ const CONTENU = ${JSON.stringify(D, null, 2)};
           </div>
           <div class="carte-corps">
             <div class="champ"><label>Nom du fichier image</label>
-              <input type="text" value="${p.fichier||''}" placeholder="ex: photo.jpg"
+              <input type="text" value="${esc(p.fichier||'')}" placeholder="ex: photo.jpg"
                 onchange="G[${gi}].photos[${pi}].fichier=this.value">
               <p class="aide">Placez ce fichier dans le même dossier que index.html</p></div>
             <div class="champ"><label>Légende</label>
-              <input type="text" value="${p.legende||''}"
+              <input type="text" value="${esc(p.legende||'')}"
                 onchange="G[${gi}].photos[${pi}].legende=this.value"></div>
             <div class="champ"><label>Texte associé (optionnel — s'ouvre au clic)</label>
               <textarea rows="4" onchange="G[${gi}].photos[${pi}].description=this.value"
@@ -786,7 +840,7 @@ const CONTENU = ${JSON.stringify(D, null, 2)};
       '✓ Galerie "' + titre + '" créée !\n\n' +
       'Le fichier ' + fichier + ' a été téléchargé automatiquement.\n' +
       'Déplacez-le dans votre dossier de site (là où se trouve index.html).\n\n' +
-      'Ensuite cliquez sur "Exporter galeries-contenu.js" et remplacez ce fichier aussi.'
+      'Ensuite cliquez sur « Exporter pour publier », puis double-cliquez « Publier le site ».'
     ), 200);
   }
 
@@ -809,6 +863,21 @@ const CONTENU = ${JSON.stringify(D, null, 2)};
     if (typeof _sauvegarderOriginal === 'function') _sauvegarderOriginal();
     sauverGaleries();
   };
+
+  // Un seul bouton : exporte ce qui a changé (contenu.js et/ou galeries-contenu.js)
+  function exporterTout() {
+    sauvegarder();
+    let n = 0;
+    if (JSON.stringify(D) !== JSON.stringify(CONTENU)) { exporterFichier(); n++; }
+    if (JSON.stringify(G) !== JSON.stringify(GALERIES)) { exporterGaleries(); n++; }
+    if (!n) { alert('Aucune modification à publier : le site est déjà à jour.'); return; }
+    setTimeout(() => alert(
+      '✓ Vos modifications sont prêtes.\n\n' +
+      'Étape suivante : ouvrez le dossier du site (sergeroy-website, sur le Bureau) ' +
+      'et double-cliquez « Publier le site ».\n' +
+      'Répondez « o » à chaque question. Le site sera à jour en ligne 2 à 5 minutes plus tard.'
+    ), 400);
+  }
 
   function exporterGaleries() {
     const texte = `// ============================================================

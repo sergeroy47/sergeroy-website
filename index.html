@@ -953,6 +953,9 @@
     try {
       const s = localStorage.getItem('serge-roy-contenu');
       if (!s) return CONTENU;
+      // Brouillon de l'admin fait sur une version antérieure de contenu.js : on l'ignore
+      const e = (o => { const x = JSON.stringify(o); let h = 0; for (let i = 0; i < x.length; i++) h = (h * 31 + x.charCodeAt(i)) | 0; return String(h); })(CONTENU);
+      if (localStorage.getItem('serge-roy-contenu-empreinte') !== e) return CONTENU;
       let local = migrerChemins(JSON.parse(s));
       // Toujours appliquer les liens depuis contenu.js
       if (local.textes && CONTENU.textes) {
