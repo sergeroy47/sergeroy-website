@@ -346,6 +346,12 @@ const CONTENU = {
   },
   "balados": [
     {
+      "titre": "Trente-cinq ans pour habiter son corps",
+      "description": "",
+      "date": "2026",
+      "fichier": "balados/Trente-cinq_ans_pour_habiter_son_corps.m4a"
+    },
+    {
       "titre": "Lâcher le contrôle pour habiter son corps",
       "description": "",
       "date": "2026",
