@@ -719,7 +719,7 @@ const GALERIES = [
       },
       {
         "fichier": "colette/colette-02.jpg",
-        "legende": "Un été d'autrefois",
+        "legende": "Jackie, Colette Georges",
         "description": ""
       },
       {
