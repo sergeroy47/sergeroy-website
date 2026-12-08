@@ -1347,6 +1347,16 @@ const GALERIES = [
         "fichier": "artzen/portrait-mur.jpg",
         "legende": "Anne",
         "description": "Une cousine lointaine, retrouvée grâce au zen, et chef cuisinière durant nos retraites zen."
+      },
+      {
+        "fichier": "artzen/IMG_1514.jpeg",
+        "legende": "Portrait d'un maître",
+        "description": "Estampe japonaise ancienne."
+      },
+      {
+        "fichier": "artzen/Seshin juin 2023.jpeg",
+        "legende": "Sesshin, juin 2023",
+        "description": "Photo de groupe à la fin de notre retraite zen."
       }
     ]
   },
@@ -1904,6 +1914,11 @@ const GALERIES = [
       {
         "fichier": "vie/serge-pere-noel.jpg",
         "legende": "En père Noël",
+        "description": ""
+      },
+      {
+        "fichier": "vie/SergePastel.jpeg",
+        "legende": "Portrait au pastel",
         "description": ""
       }
     ]
