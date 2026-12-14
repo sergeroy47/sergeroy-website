@@ -749,12 +749,12 @@ const GALERIES = [
       },
       {
         "fichier": "colette/colette-08.jpg",
-        "legende": "Deux amies, tout sourire",
+        "legende": "Deux amies, Colette et Raymonde Lamothe, son amie depuis le couvent.",
         "description": ""
       },
       {
         "fichier": "colette/colette-09.jpg",
-        "legende": "Fou rire avec un ami",
+        "legende": "Fou rire avec son frère Georges",
         "description": ""
       },
       {
@@ -794,7 +794,7 @@ const GALERIES = [
       },
       {
         "fichier": "colette/colette-18.jpg",
-        "legende": "Au vernissage",
+        "legende": "Au vernissage, avec Diane Lamothe",
         "description": ""
       },
       {
@@ -804,7 +804,7 @@ const GALERIES = [
       },
       {
         "fichier": "colette/colette-20.jpg",
-        "legende": "Taïchi à deux",
+        "legende": "Taïchi avec WillJohn",
         "description": ""
       },
       {
