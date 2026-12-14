@@ -956,6 +956,11 @@ const GALERIES = [
         "fichier": "colette/colette-50.jpg",
         "legende": "Entre amis, dans le bois au printemps",
         "description": ""
+      },
+      {
+        "fichier": "colette/colette-51.jpg",
+        "legende": "Colette, le jour de ses 79 ans",
+        "description": ""
       }
     ]
   },
