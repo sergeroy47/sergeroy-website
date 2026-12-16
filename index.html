@@ -282,6 +282,8 @@
   .portrait-modal-texte{padding:2.6rem 2.2rem;overflow-y:auto;}
   .portrait-modal-titre{font-family:var(--italic);font-style:italic;font-weight:400;font-size:clamp(28px,3vw,38px);margin-bottom:1.1rem;}
   .portrait-modal-corps p{font-size:17px;line-height:1.8;margin-bottom:1em;}
+  .portrait-modal-salut{font-family:var(--italic);font-style:italic;}
+  .portrait-modal-sous{font-family:var(--italic);font-style:italic;font-weight:400;font-size:24px;margin:1.8rem 0 0.8rem;padding-top:1.4rem;border-top:1px solid rgba(31,28,21,0.15);}
   .fermer-x{position:absolute;top:14px;right:14px;z-index:2;font-family:var(--sans);font-size:15px;font-weight:600;background:var(--papier);color:var(--encre);border:1px solid var(--trait);border-radius:999px;padding:7px 14px;cursor:pointer;}
   .fermer-x:hover{background:var(--encre);color:var(--papier);}
 
@@ -442,9 +444,9 @@
         </div>
       </div>
       <div class="reveal">
-        <button class="hero-portrait" id="hero-portrait" onclick="ouvrirPortrait()" aria-label="Lire « Cultiver trois jardins »">
-          <img src="portraits/Serge2027.jpg" alt="Serge Roy">
-          <span class="indice"><b>Cultiver trois jardins</b> <span>Cliquez pour lire →</span></span>
+        <button class="hero-portrait" id="hero-portrait" onclick="ouvrirPortrait()" aria-label="Lire le mot de bienvenue">
+          <img src="portraits/Serge80.jpg" alt="Portrait de Serge Roy">
+          <span class="indice"><b>Bienvenue</b> <span>Cliquez pour lire →</span></span>
         </button>
       </div>
     </div>
@@ -655,12 +657,15 @@
 <button class="haut" id="haut" aria-label="Revenir en haut de la page"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
 
 <!-- PORTRAIT -->
-<div class="portrait-modal" id="portrait-modal" onclick="if(event.target===this)fermerPortrait()" role="dialog" aria-modal="true" aria-label="Cultiver trois jardins">
+<div class="portrait-modal" id="portrait-modal" onclick="if(event.target===this)fermerPortrait()" role="dialog" aria-modal="true" aria-label="Bienvenue">
   <div class="portrait-modal-corps">
     <button class="fermer-x" onclick="fermerPortrait()">✕ Fermer</button>
-    <div class="portrait-modal-img"><img src="portraits/Serge2027.jpg" alt="Serge Roy à sa table de travail"></div>
+    <div class="portrait-modal-img"><img src="portraits/Serge80.jpg" alt="Portrait de Serge Roy"></div>
     <div class="portrait-modal-texte">
-      <h2 class="portrait-modal-titre">Cultiver trois jardins</h2>
+      <h2 class="portrait-modal-titre">Bienvenue</h2>
+      <p>J'ai ajouté un peu d'intelligence artificielle pour présenter mes documents originaux accumulés depuis 40 ans sur mon ordinateur.</p>
+      <p class="portrait-modal-salut">Bonne visite !</p>
+      <h3 class="portrait-modal-sous">Cultiver trois jardins</h3>
       <p>J'ai longtemps vécu tourné vers l'action : l'éducation par les médias, les réseaux télématiques, le multimédia pédagogique. Une vie de projets, d'équipes et d'échéances.</p>
       <p>Depuis ma retraite, le rythme a changé. Je cultive aujourd'hui trois jardins : le jardin de terre à Longueuil, le jardin intérieur de la méditation Zen et du Taïchi, et le jardin des idées, à travers mes écrits et mes collages Poésie-Secours.</p>
       <p>Ce qui compte maintenant, c'est moins de faire que d'être présent — à la terre, au souffle, aux gens que j'aime. Regarder pousser les choses, sans les presser.</p>
