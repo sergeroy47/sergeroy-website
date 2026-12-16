@@ -87,6 +87,13 @@ const CONTENU = {
     },
     {
       "categorie": "Mémoire familiale",
+      "titre": "Sur la piste de mon ADN",
+      "extrait": "Le Genographic Project du National Geographic, les Néandertaliens, les Roy dit Desjardins… Alors que l'on se croit unique, nous sommes le monde. Nous sommes tous de NOUS-Nous.",
+      "date": "2014",
+      "lien": "textes/sur-la-piste-de-mon-adn.html"
+    },
+    {
+      "categorie": "Mémoire familiale",
       "titre": "Cultiver la vie, apprivoiser la mort",
       "extrait": "Famille Rosaire Roy — Yvonne Dépeault. L'histoire de mes parents et de leur famille de neuf enfants, écrite pour l'album souvenir des familles d'Acton Vale.",
       "date": "2009",

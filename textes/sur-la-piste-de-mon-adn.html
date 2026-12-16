@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sur la piste de mon ADN — Serge Roy</title>
+  <meta name="description" content="Sur la piste de mon ADN : le Genographic Project du National Geographic, la généalogie des Roy dit Desjardins, et la découverte que nous sommes tous parents — « Nous sommes l'Univers. »">
+  <link rel="canonical" href="https://sergeroy.ca/textes/sur-la-piste-de-mon-adn.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sergeroy.ca/textes/sur-la-piste-de-mon-adn.html">
+  <meta property="og:title" content="Sur la piste de mon ADN — Serge Roy">
+  <meta property="og:description" content="Sur la piste de mon ADN : le Genographic Project du National Geographic, la généalogie des Roy dit Desjardins, et la découverte que nous sommes tous parents — « Nous sommes l'Univers. »">
+  <meta property="og:image" content="https://sergeroy.ca/og-image.jpg">
+  <meta property="og:site_name" content="Serge Roy">
+  <meta property="og:locale" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --encre: #1c1a14;
+      --terre: #6b5c45;
+      --mousse: #5a6e4a;
+      --sage: #8fa67e;
+      --lin: #f2ead8;
+      --parchemin: #faf6ee;
+      --or: #b8903a;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--parchemin);
+      color: var(--encre);
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 19px;
+      line-height: 1.85;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.2rem 3rem;
+      background: rgba(250,246,238,0.93);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(107,92,69,0.15);
+    }
+    .nav-marque {
+      font-family: 'Cinzel', serif; font-size: 0.95rem;
+      letter-spacing: 0.12em; color: var(--terre); text-decoration: none;
+    }
+    .nav-retour {
+      font-family: 'EB Garamond', serif; font-size: 0.9rem;
+      letter-spacing: 0.08em; color: var(--encre); text-decoration: none;
+      text-transform: uppercase; opacity: 0.65; transition: opacity 0.2s;
+    }
+    .nav-retour:hover { opacity: 1; color: var(--mousse); }
+    .nav-retour::before { content: '← '; }
+
+    .article-entete {
+      max-width: 720px; margin: 0 auto;
+      padding: 9rem 2rem 4rem;
+      text-align: center;
+    }
+
+    .article-categorie {
+      font-family: 'Cinzel', serif; font-size: 0.82rem;
+      letter-spacing: 0.3em; text-transform: uppercase;
+      color: var(--or); display: block; margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 300; line-height: 1.1;
+      color: var(--encre); margin-bottom: 0.4em;
+    }
+
+    .article-sous-titre {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem; font-style: italic; font-weight: 300;
+      color: var(--terre); margin-bottom: 2rem;
+    }
+
+    .article-meta {
+      font-size: 0.85rem; letter-spacing: 0.08em;
+      color: var(--terre); opacity: 0.7;
+    }
+
+    .separateur {
+      width: 60px; height: 1px;
+      background: var(--or);
+      margin: 2rem auto;
+    }
+
+    .article-corps {
+      max-width: 680px; margin: 0 auto;
+      padding: 0 2rem 6rem;
+    }
+
+    .intro-bloc {
+      background: var(--lin);
+      border-left: 3px solid var(--mousse);
+      padding: 1.5rem 2rem;
+      margin-bottom: 3rem;
+      font-style: italic;
+      color: var(--terre);
+    }
+    .intro-bloc a { color: var(--mousse); }
+
+    .partie-titre {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem; font-weight: 400;
+      color: var(--mousse);
+      margin: 3.5rem 0 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(90,110,74,0.25);
+    }
+    .partie-titre:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+
+    p { margin-bottom: 1.4rem; }
+
+    blockquote {
+      border-left: 2px solid var(--or);
+      padding: 0.5rem 0 0.5rem 1.5rem;
+      margin: 2rem 0;
+      font-style: italic;
+      color: var(--terre);
+      font-size: 1.05rem;
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(107,92,69,0.2);
+    }
+
+    .signature-nom {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem; font-style: italic;
+      color: var(--encre);
+    }
+
+    .signature-date {
+      font-size: 0.85rem; color: var(--terre); opacity: 0.7;
+      letter-spacing: 0.05em; margin-top: 0.3rem;
+    }
+
+    .lien-galerie {
+      text-align: center;
+      margin: 3.5rem 0 1rem;
+    }
+    .lien-galerie a {
+      display: inline-block;
+      font-family: 'EB Garamond', serif;
+      font-size: 0.9rem; letter-spacing: 0.1em;
+      text-transform: uppercase; text-decoration: none;
+      padding: 0.75rem 2rem;
+      border: 1px solid var(--mousse); color: var(--mousse);
+      transition: all 0.3s;
+      margin: 0.4rem;
+    }
+    .lien-galerie a:hover { background: var(--mousse); color: var(--parchemin); }
+
+    .nav-bas {
+      background: var(--lin);
+      text-align: center; padding: 3rem 2rem;
+      border-top: 1px solid rgba(107,92,69,0.15);
+    }
+
+    .nav-bas a {
+      display: inline-block;
+      font-family: 'EB Garamond', serif;
+      font-size: 0.9rem; letter-spacing: 0.1em;
+      text-transform: uppercase; text-decoration: none;
+      padding: 0.75rem 2rem;
+      border: 1px solid var(--terre); color: var(--terre);
+      transition: all 0.3s;
+    }
+
+    .nav-bas a:hover { background: var(--terre); color: var(--parchemin); }
+
+    footer {
+      background: var(--encre); color: var(--lin);
+      text-align: center; padding: 2.5rem;
+    }
+    .footer-marque {
+      font-family: 'Cinzel', serif; font-size: 1rem;
+      letter-spacing: 0.2em; color: var(--or);
+    }
+
+    @media (max-width: 640px) {
+      nav { padding: 1rem 1.2rem; }
+      .article-entete { padding: 7rem 1.2rem 3rem; }
+      .article-corps { padding: 0 1.2rem 4rem; }
+    }
+
+    .article-corps p a { color: var(--mousse); }
+    .fiche {
+      background: var(--lin);
+      border: 1px solid rgba(107,92,69,0.18);
+      padding: 1.6rem 2rem; margin: 3rem 0 2rem;
+      font-size: 0.95rem; line-height: 1.7;
+    }
+    .fiche-titre {
+      font-family: 'Cinzel', serif; font-size: 0.8rem;
+      letter-spacing: 0.25em; text-transform: uppercase;
+      color: var(--or); margin-bottom: 1rem;
+    }
+    .fiche dl { display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 1.2rem; }
+    .fiche dt { color: var(--terre); }
+    .fiche dd { color: var(--encre); }
+    .fiche-note { font-size: 0.85rem; color: var(--terre); opacity: 0.8; margin: 1rem 0 0; }
+    .documents-source {
+      text-align: center; font-size: 0.85rem; color: var(--terre);
+      opacity: 0.75; margin: 2.5rem 0 0;
+    }
+    .documents-source a { color: var(--terre); }
+    .chute { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-style: italic; text-align: center; color: var(--mousse); margin: 2.5rem 0; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="../index.html" class="nav-marque">SERGE ROY</a>
+    <a href="../index.html#textes" class="nav-retour">Tous les textes</a>
+  </nav>
+
+  <header class="article-entete">
+    <span class="article-categorie">Mémoire familiale</span>
+    <h1>Sur la piste de mon ADN</h1>
+    <p class="article-sous-titre">Nous sommes tous de NOUS-Nous</p>
+    <div class="article-meta">Serge Roy &nbsp;·&nbsp; Genographic Project, 2014</div>
+    <div class="separateur"></div>
+  </header>
+
+  <main class="article-corps">
+
+    <div class="intro-bloc">
+      Après <a href="antoine-roy-la-fin-tragique.html">Antoine Roy</a>, notre premier ancêtre en Amérique, et <a href="kamouraska-1974.html">Kamouraska</a>, le village de Pierre son fils, ce texte remonte beaucoup plus loin : jusqu'aux premiers humains sortis d'Afrique, il y a 60&nbsp;000 ans.
+    </div>
+
+    <p>Voilà une quinzaine d'années, j'ai participé à un projet de recherche du National Geographic sur les origines de l'humanité à l'aide de l'ADN : <em>Genographic</em>.</p>
+
+    <p>À l'aide du séquençage de notre ADN, il écrivait le parcours de nos ancêtres humanoïdes. J'ai appris ainsi que je n'avais aucune parenté avec les Amérindiens et beaucoup de liens avec les Maoris d'Australie. Qu'une petite partie de mon génome me venait des <a href="https://fr.wikipedia.org/wiki/Homme_de_N%C3%A9andertal">Néandertaliens</a>. Et plusieurs années plus tard, on a découvert une correspondance avec une autre peuplade de la Sibérie, les <a href="https://fr.wikipedia.org/wiki/Homme_de_Denisova">Dénisoviens</a>.</p>
+
+    <p>J'étais un maillon dans la grande aventure humaine.</p>
+
+    <p>Je me suis intéressé aussi à ma généalogie, et j'ai constaté que j'étais parent avec les Tétreault, Gamache, Michaud, etc. Des noms de personnes que je croisais dans mon entourage et que je prenais pour des étrangers étaient en fait mes parents. J'appartenais à la famille de mon père et de ma mère, les Roy et les Dépeault, sans horizon ou attachement. C'est ainsi que j'ai aussi appris que le nom de ma famille est Roy dit Desjardins. Le gouvernement du Québec, vers 1900, a obligé mon grand-père à choisir entre les deux appellations. Et mon grand-père a choisi de conserver Roy comme nom de famille. Mais d'autres parents ont choisi de conserver Desjardins. Comme Alphonse Desjardins, celui qui a fondé les caisses populaires devenues le Mouvement Desjardins.</p>
+
+    <p>J'ai fait faire ensuite l'analyse de mon ADN à des fins généalogiques. À ma grande surprise, les croisements des banques de données m'apparentaient à une multitude de noms que je n'aurais jamais imaginé être les miens. Alors que l'on se croit unique, appartenant à un petit clan, nous sommes le monde. Nous sommes le réseau humain dans ses ramifications les plus étranges. Je ne suis plus l'étrange étranger, mais plutôt le nôtre, le nous.</p>
+
+    <p>Le surnom de mon frère Jean-Noël est NOUNOU. Nous sommes tous de NOUS-Nous.</p>
+
+    <p>Une analyse plus poussée nous apparente aux animaux, aux plantes. Et l'on finit par apprendre que nous sommes des «&nbsp;poussières d'étoiles&nbsp;». «&nbsp;Qui suis-je&nbsp;?&nbsp;»</p>
+
+    <p class="chute">Nous sommes l'Univers.</p>
+
+    <aside class="fiche">
+      <div class="fiche-titre">Mes résultats · Genographic Project, 2014</div>
+      <dl>
+        <dt>Néandertal</dt><dd>1,8 %</dd>
+        <dt>Dénisovien</dt><dd>2,3 %</dd>
+        <dt>Lignée maternelle</dt><dd>H3 — sortie d'Afrique, puis l'Europe de l'Ouest après la dernière glaciation</dd>
+        <dt>Lignée paternelle</dt><dd>I-M253 — l'Europe du Nord, surtout la Scandinavie</dd>
+        <dt>Origines régionales</dt><dd>41 % méditerranéenne · 40 % nord-européenne · 18 % sud-ouest asiatique</dd>
+      </dl>
+      <p class="fiche-note">Les populations de référence les plus proches : allemande et toscane.</p>
+    </aside>
+
+    <div class="lien-galerie">
+      <a href="kamouraska-1974.html">← Kamouraska, 1974</a>
+      <a href="../galerie-famille.html">Voir les photos de la famille →</a>
+      <a href="la-vie-en-reseau.html">La vie en réseau →</a>
+    </div>
+
+    <p class="documents-source">Documents sources (en anglais) : <a href="adn/genographic-parcours-ancestral.pdf">le parcours de mes ancêtres</a> · <a href="adn/genographic-infographie.pdf">l'infographie</a></p>
+
+    <div class="signature">
+      <div class="signature-nom">Serge Roy</div>
+      <div class="signature-date">Longueuil, décembre 2026</div>
+    </div>
+
+  </main>
+
+  <div class="nav-bas">
+    <a href="../index.html#textes">← Retour aux textes</a>
+  </div>
+
+  <footer>
+    <div class="footer-marque">SERGE ROY</div>
+  </footer>
+
+<script src="../outils-lecture.js?v=20260719a" defer></script>
+</body>
+</html>
