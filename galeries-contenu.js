@@ -122,6 +122,11 @@ const GALERIES = [
         "description": "La gymnastique faisait partie des activités de jeunesse de Rosaire. Comme il s'est marié à 29 ans, il a eu beaucoup de temps libre dans la vingtaine. Il aimait raconter qu'il avait couru avec Gérard Côté, le premier Canadien à avoir gagné le marathon de Boston."
       },
       {
+        "fichier": "Famille/IMG_2023.jpeg",
+        "legende": "Chez ma sœur Ghislaine, à Saint-Hyacinthe",
+        "description": "Première rangée, de gauche à droite : Ghislaine, Mariette, Rosaire, Perle et Denise.\n\nDeuxième rangée : Marcel, Serge, Suzanne et Jean-Noël."
+      },
+      {
         "fichier": "Famille/FamilleGroupe.jpg",
         "legende": "Portrait de famille",
         "description": "Photo prise sur le balcon de notre maison de la rue Lemay, à Acton Vale. Nous étions 9 enfants, mais on n'en voit que 6 sur la photo : il manque ma plus jeune sœur Denise, ma sœur la plus vieille Ghislaine et l'aîné de la famille, mon frère Jean-Luc. Je suis au premier plan, entouré de mes jeunes frères Jean-Noël et Marcel."
