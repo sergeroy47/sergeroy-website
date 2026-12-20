@@ -1361,6 +1361,88 @@ const GALERIES = [
     ]
   },
   {
+    "id": "poesie-secours",
+    "type": "creation",
+    "fichier": "galerie-poesie-secours.html",
+    "etiquette": "Collection 1980 — aujourd'hui",
+    "titre": "Poésie-Secours",
+    "sousTitre": "Photographie, texte manuscrit, fond peint — des collages qui explorent la conscience et la crise écologique.",
+    "intro": "",
+    "vignette": "collages/PoesieSecours.jpeg",
+    "photos": [
+      {
+        "fichier": "collages/PoesieSecours.jpeg",
+        "legende": "Poésie-Secours",
+        "description": "Poésie-Secours : ce titre n'est pas anodin. Il évoque une bouée de sauvetage, un geste de résistance face au tumulte du monde. Ces collages sont nés d'un besoin viscéral de maintenir l'équilibre entre le chaos qui nous entoure et la sérénité que la pratique spirituelle nous enseigne à cultiver. Ces œuvres sont des méditations visuelles où les fonds rouge-orangé incandescents — métaphores de l'impermanence, du Big Bang cosmique, des incendies écologiques..."
+      },
+      {
+        "fichier": "collages/Paix.jpg",
+        "legende": "Paix",
+        "description": "Depuis plusieurs années, ma pratique du Zen m'a appris que l'éveil ne se trouve pas dans le rejet du chaos, mais dans sa reconnaissance lucide. Que la paix soit avec vous."
+      },
+      {
+        "fichier": "collages/BigBang.jpg",
+        "legende": "Vivre est un miracle",
+        "description": "\"Avec le Big Bang, c'est comme si nous vivions au milieu d'une explosion. Être ici maintenant est un miracle.\"\nLe vertige cosmique : L'univers en expansion perpétuelle, l'impermanence radicale, le chaos créateur. Nous sommes littéralement des poussières d'étoiles projetées dans une explosion qui dure depuis 13,8 milliards d'années."
+      },
+      {
+        "fichier": "collages/Paradis.jpg",
+        "legende": "Paradis",
+        "description": "L'œuvre semble évoquer la perte d'un état de grâce, d'une connaissance ou d'une connexion avec quelque chose d'essentiel. Le \"secret perdu\" pourrait faire référence à une sagesse ancienne, à une innocence originelle, ou à une capacité d'être en harmonie avec la nature. \nThèmes universels de mémoire, de temps qui passe et de ce qui se perd irrémédiablement dans le flux de la vie."
+      },
+      {
+        "fichier": "collages/Liberation.jpg",
+        "legende": "Libération",
+        "description": "\"Allons à la recherche de ceux qui ont tué l'esclave en chacun d'eux, \npour mener la guerre aux maîtres qui nourrissent l'esclave en chacun des autres\"\nLa vraie libération commence par tuer l'esclave intérieur.\n"
+      },
+      {
+        "fichier": "collages/signe de vie.jpg",
+        "legende": "Signe de vie",
+        "description": ""
+      },
+      {
+        "fichier": "collages/Vive folie.jpg",
+        "legende": "Vive folie",
+        "description": "Dormions-nous quand les dieux sont venus reprendre leurs biens?"
+      },
+      {
+        "fichier": "collages/Grand jeu de la vie.jpg",
+        "legende": "Au grand jeu de la vie.",
+        "description": "Au grand jeu de la vie, seuls les enfants jouent, les autres travaillent."
+      },
+      {
+        "fichier": "collages/Jonglerie.jpeg",
+        "legende": "Jonglerie",
+        "description": "S'amuser au jeu de la vie en faisant des acrobaties."
+      },
+      {
+        "fichier": "collages/Existence.jpg",
+        "legende": "Existence dépanne",
+        "description": "L'existence est toujours là pour nous sortir du trou.\n\"This give existence purpose,\"  Friston said : \"Existence, mind you, not only life\""
+      },
+      {
+        "fichier": "collages/Je amuse est-ce moi-meme.jpeg",
+        "legende": "Je m'amuse est-ce moi-même",
+        "description": "Vivre c'est s'amuser un peu… beaucoup… passionnément !"
+      },
+      {
+        "fichier": "collages/J'Ai soif.jpg",
+        "legende": "J'ai soif",
+        "description": "Là où l'eau coule en silence."
+      },
+      {
+        "fichier": "collages/Pouvoir magique.jpg",
+        "legende": "Simplicité de la vie",
+        "description": "Ne rien faire que l'essentiel!"
+      },
+      {
+        "fichier": "collages/Artiste roi boiteux.jpg",
+        "legende": "L'artiste comme roi boiteux",
+        "description": "Une seule question grammaticale intéresse le poète : Doit-on dire \"je me tais?\" ou \"je me tue?\"\nJe se tue.\nJe se tais.\nJe se tue, la mort.\nJe se tais, l'illumination.\n\n\n\n"
+      }
+    ]
+  },
+  {
     "id": "amis",
     "type": "photo",
     "fichier": "galerie-amis.html",

@@ -79,7 +79,7 @@
   <div class="footer-marque">SERGE ROY</div>
   <div class="footer-sous">Espace de mémoire, de création et de contemplation.</div>
 </footer>
-<script src="galeries-contenu.js?v=20261202f"></script>
+<script src="galeries-contenu.js?v=20261220a"></script>
 <script>
   function getGaleries() {
     try {
@@ -131,10 +131,9 @@
     grille.appendChild(a);
   });
 
-  // Deux sections vivent sur la page d'accueil : on y renvoie
+  // Poésie-Secours a maintenant sa propre galerie (galeries-contenu.js).
+  // La section « Créations » vit sur la page d'accueil : on y renvoie
   [
-    { href:'index.html#collages', etiquette:'Collection 1980 — aujourd\u0027hui', titre:'Poésie-Secours',
-      sous:'Photographie, texte manuscrit, fond peint.', vignette:'collages/PoesieSecours.jpeg', compte:'14 collages' },
     { href:'index.html#creations', etiquette:'Dessins · Collages · Calligraphies', titre:'Créations',
       sous:'Ce qui ne relève pas de la série Poésie-Secours.', vignette:'creations/peinture-1970.jpg', compte:'5 œuvres' }
   ].forEach(c => {
