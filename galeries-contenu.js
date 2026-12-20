@@ -112,11 +112,6 @@ const GALERIES = [
         "description": "Pendant plusieurs années, mon père faisait une patinoire dans la cour arrière, soit dans son jardin. On voit ici Yvonne et Rosaire et derrière eux la maison de nos voisins, notre oncle Conrad Fournier et sa femme Léa Roy, la sœur de mon père. C'est sur cette patinoire que j'ai appris à patiner."
       },
       {
-        "fichier": "Famille/PatinoireSergeJeanLuc.jpg",
-        "legende": "Sur la patinoire derrière chez nous",
-        "description": "La même patinoire que mon père Rosaire faisait chaque hiver dans la cour arrière. À gauche, mon cousin Michel Savoie ; au centre, moi, avec les vieux patins de gardien de but de mon père ; à droite, mon frère Jean-Luc, sérieux avec son bâton de hockey."
-      },
-      {
         "fichier": "Famille/RosaireGardienDebut.jpg",
         "legende": "Rosaire, gardien de but",
         "description": "Rosaire était un sportif, dans un village très sportif. On le voit ici comme hockeyeur, et sur une autre photo comme gymnaste, mais il était surtout un joueur de baseball. C'est d'ailleurs comme ça que ma mère l'a connu : lui comme joueur de baseball au deuxième but, elle comme simple spectatrice au stade local. C'est le début de notre histoire familiale.\n\nMais un jour, après deux ou trois enfants, Yvonne a demandé à Rosaire de laisser le baseball, qui occupait toutes ses fins de semaine d'été, pour s'occuper de sa famille — et peut-être commencer son jardin."
@@ -205,11 +200,6 @@ const GALERIES = [
         "fichier": "Famille/Suzanne60ans.jpg",
         "legende": "Suzanne — montage pour ses 60 ans",
         "description": "Un montage que j'ai réalisé pour ma sœur Suzanne à ses soixante ans : l'enfant en manteau d'hiver, la jeune femme, la randonneuse — plusieurs âges d'une même vie réunis sur un même fond.\n\nC'est elle qui a écrit, pour mes quarante ans : « Mon enfant, mon mari, mon amant, mon père, mon ami, mon frère. » Sa lettre se trouve dans le texte « Ti-Gus », dans la section Mes textes du site."
-      },
-      {
-        "fichier": "Famille/SergePerleConfirmation1953.jpg",
-        "legende": "Perle et moi, confirmation 1953",
-        "description": "Ma sœur Perle et moi le jour de notre confirmation, en 1953. Nous n'avions qu'un an de différence. Elle l'a écrit pour mes quarante ans : « Avec seulement un an de différence, on peut presque tout partager : les amis, le lit, l'espace, la colonie de vacances… mes meilleurs souvenirs d'enfance sont avec toi. » Sa lettre se trouve dans le texte « Ti-Gus », dans la section Mes textes du site."
       },
       {
         "fichier": "Famille/Denise.jpg",
@@ -1705,6 +1695,16 @@ const GALERIES = [
         "fichier": "vie/serge-enfant-portrait.jpg",
         "legende": "Portrait d'enfant",
         "description": "J'aime particulièrement cette photo de ma jeunesse. Ma mère devait être malade, car elle ne m'aurait jamais laissé aller à l'école pour prendre une photo avec cette allure. Mais c'est moi au naturel."
+      },
+      {
+        "fichier": "Famille/PatinoireSergeJeanLuc.jpg",
+        "legende": "Sur la patinoire derrière chez nous",
+        "description": "La même patinoire que mon père Rosaire faisait chaque hiver dans la cour arrière. À gauche, mon cousin Michel Savoie ; au centre, moi, avec les vieux patins de gardien de but de mon père ; à droite, mon frère Jean-Luc, sérieux avec son bâton de hockey."
+      },
+      {
+        "fichier": "Famille/SergePerleConfirmation1953.jpg",
+        "legende": "Perle et moi, confirmation 1953",
+        "description": "Ma sœur Perle et moi le jour de notre confirmation, en 1953. Nous n'avions qu'un an de différence. Elle l'a écrit pour mes quarante ans : « Avec seulement un an de différence, on peut presque tout partager : les amis, le lit, l'espace, la colonie de vacances… mes meilleurs souvenirs d'enfance sont avec toi. » Sa lettre se trouve dans le texte « Ti-Gus », dans la section Mes textes du site."
       },
       {
         "fichier": "vie/serge-cheval.jpg",
