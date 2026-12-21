@@ -79,7 +79,7 @@
   <div class="footer-marque">SERGE ROY</div>
   <div class="footer-sous">Espace de mémoire, de création et de contemplation.</div>
 </footer>
-<script src="galeries-contenu.js?v=20261220a"></script>
+<script src="galeries-contenu.js?v=20261220b"></script>
 <script>
   function getGaleries() {
     try {
@@ -131,25 +131,6 @@
     grille.appendChild(a);
   });
 
-  // Poésie-Secours a maintenant sa propre galerie (galeries-contenu.js).
-  // La section « Créations » vit sur la page d'accueil : on y renvoie
-  [
-    { href:'index.html#creations', etiquette:'Dessins · Collages · Calligraphies', titre:'Créations',
-      sous:'Ce qui ne relève pas de la série Poésie-Secours.', vignette:'creations/peinture-1970.jpg', compte:'5 œuvres' }
-  ].forEach(c => {
-    const a = document.createElement('a');
-    a.href = c.href;
-    a.className = 'galerie-carte apparaitre';
-    a.innerHTML = `
-      <div class="galerie-vignette"><img src="${c.vignette}" alt="${c.titre}"><div class="galerie-voile"></div><span class="galerie-compte">${c.compte}</span></div>
-      <div class="galerie-info">
-        <div class="galerie-etiquette">${c.etiquette}</div>
-        <div class="galerie-titre">${c.titre}</div>
-        <div class="galerie-desc">${c.sous}</div>
-        <span class="galerie-lien">Voir →</span>
-      </div>`;
-    grille.appendChild(a);
-  });
   const obs = new IntersectionObserver(entries => {
     entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 120); obs.unobserve(e.target); } });
   }, { threshold: 0.1 });

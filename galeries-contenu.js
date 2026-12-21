@@ -1443,6 +1443,43 @@ const GALERIES = [
     ]
   },
   {
+    "id": "creations",
+    "type": "creation",
+    "fichier": "galerie-creations.html",
+    "etiquette": "Dessins · Collages · Calligraphies",
+    "titre": "Créations",
+    "sousTitre": "Ce qui ne relève pas de la série Poésie-Secours.",
+    "intro": "",
+    "vignette": "creations/peinture-1970.jpg",
+    "photos": [
+      {
+        "fichier": "creations/peinture-1970.jpg",
+        "legende": "Le visage",
+        "description": "Une peinture des années 1970, dont j'avais complètement oublié l'existence.\n\nAu mariage de Noémie, une de ses cousines me demande si je me rappelle de cette peinture, dont elle me décrit le contenu. Pas du tout. Quelques jours plus tard, elle m'envoie une photo. Et là, oui, je me rappelle."
+      },
+      {
+        "fichier": "creations/port-montreal-riopelle.jpg",
+        "legende": "Port de Montréal",
+        "description": "Le port de Montréal et la silhouette du centre-ville, traités en touches d'aquarelle — un clin d'œil à Riopelle."
+      },
+      {
+        "fichier": "creations/hiver-colore.jpg",
+        "legende": "Hiver coloré",
+        "description": "Un sentier d'hiver traité en couleurs : les branches bleues, les ors et les orangés d'un automne rêvé sur la neige."
+      },
+      {
+        "fichier": "creations/dogen-pecheur.jpg",
+        "legende": "Ceux qui se pêchent eux-mêmes",
+        "description": "« Ceux qui se pêchent eux-mêmes, ceux qui pêchent l'hameçon, ceux qui sont pêchés par l'hameçon, et ceux qui sont pêchés par la Voie. »\n\n— Dogen, le pêcheur"
+      },
+      {
+        "fichier": "creations/verdir_sa_vie.jpg",
+        "legende": "Les multiples voies de la réalité",
+        "description": "Verdir sa vie... c'est l'apaiser..."
+      }
+    ]
+  },
+  {
     "id": "amis",
     "type": "photo",
     "fichier": "galerie-amis.html",
