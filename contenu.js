@@ -221,14 +221,14 @@ const CONTENU = {
     {
       "numero": "PS — 0013",
       "titre": "Poésie-Secours",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/PoesieSecours.jpeg",
       "description": "Poésie-Secours : ce titre n'est pas anodin. Il évoque une bouée de sauvetage, un geste de résistance face au tumulte du monde. Ces collages sont nés d'un besoin viscéral de maintenir l'équilibre entre le chaos qui nous entoure et la sérénité que la pratique spirituelle nous enseigne à cultiver. Ces œuvres sont des méditations visuelles où les fonds rouge-orangé incandescents — métaphores de l'impermanence, du Big Bang cosmique, des incendies écologiques..."
     },
     {
       "numero": "PS — 005",
       "titre": "Paix",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Paix.jpg",
       "description": "Depuis plusieurs années, ma pratique du Zen m'a appris que l'éveil ne se trouve pas dans le rejet du chaos, mais dans sa reconnaissance lucide. Que la paix soit avec vous."
     },
@@ -256,62 +256,62 @@ const CONTENU = {
     {
       "numero": "PS — 004",
       "titre": "Signe de vie",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/signe de vie.jpg"
     },
     {
       "numero": "PS — 006",
       "titre": "Vive folie",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Vive folie.jpg",
       "description": "Dormions-nous quand les dieux sont venus reprendre leurs biens?"
     },
     {
       "numero": "PS — 007",
       "titre": "Au grand jeu de la vie.",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Grand jeu de la vie.jpg",
       "description": "Au grand jeu de la vie, seuls les enfants jouent, les autres travaillent."
     },
     {
       "numero": "PS — 008",
       "titre": "Jonglerie",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Jonglerie.jpeg",
       "description": "S'amuser au jeu de la vie en faisant des acrobaties."
     },
     {
       "numero": "PS — 009",
       "titre": "Existence dépanne",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Existence.jpg",
       "description": "L'existence est toujours là pour nous sortir du trou.\n\"This give existence purpose,\"  Friston said : \"Existence, mind you, not only life\""
     },
     {
       "numero": "PS — 0010",
       "titre": "Je m'amuse est-ce moi-même",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Je amuse est-ce moi-meme.jpeg",
       "description": "Vivre c'est s'amuser un peu… beaucoup… passionnément !"
     },
     {
       "numero": "PS — 0011",
       "titre": "J'ai soif",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/J'Ai soif.jpg",
       "description": "Là où l'eau coule en silence."
     },
     {
       "numero": "PS — 0012",
       "titre": "Simplicité de la vie",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Pouvoir magique.jpg",
       "description": "Ne rien faire que l'essentiel!"
     },
     {
       "numero": "PS — 0014",
       "titre": "L'artiste comme roi boiteux",
-      "annee": "circa 19xx",
+      "annee": "Entre 1981 et 1991",
       "fichier": "collages/Artiste roi boiteux.jpg",
       "description": "Une seule question grammaticale intéresse le poète : Doit-on dire \"je me tais?\" ou \"je me tue?\"\nJe se tue.\nJe se tais.\nJe se tue, la mort.\nJe se tais, l'illumination.\n\n\n\n"
     }
