@@ -3,7 +3,7 @@
    ============================================================ */
 :root {
   --encre:#1c1a14; --terre:#6b5c45; --mousse:#5a6e4a;
-  --lin:#f2ead8; --parchemin:#faf6ee; --or:#b8903a;
+  --lin:#f2ead8; --parchemin:#faf6ee; --or:#b8903a; --or-texte:#86621f;
   --ombre:rgba(28,26,20,0.08);
 }
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -15,18 +15,18 @@ body::before { content:''; position:fixed; inset:0; background-image:url("data:i
 nav { position:fixed; top:0; left:0; right:0; z-index:100; display:flex; justify-content:space-between; align-items:center; padding:1.1rem 3rem; background:rgba(250,246,238,0.93); backdrop-filter:blur(8px); border-bottom:1px solid rgba(107,92,69,0.15); }
 .nav-retour { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--terre); text-decoration:none; transition:color 0.2s; }
 .nav-retour:hover { color:var(--mousse); }
-.nav-titre { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--or); }
+.nav-titre { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--or-texte); }
 
 /* ── EN-TÊTE ── */
 .entete { padding:10rem 2rem 4rem; text-align:center; position:relative; z-index:1; }
 .entete-ornement { width:1px; height:60px; background:linear-gradient(to bottom,transparent,var(--or),transparent); margin:0 auto 2.5rem; }
-.entete-etiquette { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--or); display:block; margin-bottom:1rem; }
+.entete-etiquette { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--or-texte); display:block; margin-bottom:1rem; }
 .entete h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(2.5rem,7vw,5rem); font-weight:300; color:var(--encre); line-height:1.05; }
 .entete h1 em { color:var(--mousse); font-style:italic; }
 .separateur { width:50px; height:1px; background:var(--or); margin:1.5rem auto; }
 .entete-sous { font-family:'Cormorant Garamond',serif; font-size:1.15rem; font-style:italic; color:var(--terre); max-width:520px; margin:0 auto 0.5rem; }
-.entete-intro { font-size:1rem; color:var(--terre); opacity:0.75; max-width:480px; margin:0 auto; }
-.entete-compte { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.2em; color:var(--or); margin-top:1.5rem; display:block; }
+.entete-intro { font-size:1rem; color:var(--terre); opacity:0.92; max-width:480px; margin:0 auto; }
+.entete-compte { font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.2em; color:var(--or-texte); margin-top:1.5rem; display:block; }
 
 /* ── MOSAÏQUE ── */
 .galerie-conteneur { max-width:1300px; margin:0 auto; padding:2rem 1.5rem 6rem; position:relative; z-index:1; }
@@ -132,7 +132,7 @@ nav { position:fixed; top:0; left:0; right:0; z-index:100; display:flex; justify
 /* ── PIED ── */
 footer { background:var(--encre); color:var(--lin); text-align:center; padding:3rem 2rem; position:relative; z-index:1; }
 .footer-marque { font-family:'Cinzel',serif; font-size:1rem; letter-spacing:0.2em; color:var(--or); margin-bottom:0.5rem; }
-.footer-sous { font-size:0.85rem; opacity:0.4; font-style:italic; }
+.footer-sous { font-size:0.85rem; opacity:0.92; font-style:italic; }
 .footer-lien { display:inline-block; margin-top:1.2rem; font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--or); text-decoration:none; border:1px solid var(--or); padding:0.45rem 1.1rem; transition:all 0.2s; }
 .footer-lien:hover { background:var(--or); color:var(--encre); }
 

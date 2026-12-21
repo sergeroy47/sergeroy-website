@@ -23,7 +23,7 @@
       --sage: #8fa67e;
       --lin: #f2ead8;
       --parchemin: #faf6ee;
-      --or: #b8903a;
+      --or: #b8903a; --or-texte:#86621f;
       --ombre: rgba(28,26,20,0.08);
     }
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -57,12 +57,12 @@
     .nav-retour {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.18em;
       text-transform: uppercase; color: var(--terre); text-decoration: none;
-      opacity: 0.8; transition: opacity 0.2s, color 0.2s;
+      opacity: 0.92; transition: opacity 0.2s, color 0.2s;
     }
     .nav-retour:hover { opacity: 1; color: var(--mousse); }
     .nav-categorie {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.25em;
-      text-transform: uppercase; color: var(--or);
+      text-transform: uppercase; color: var(--or-texte);
     }
 
     /* ── COUVERTURE ── */
@@ -130,7 +130,7 @@
     }
     .partie-num {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.3em;
-      text-transform: uppercase; color: var(--or); display: block; margin-bottom: 0.8rem;
+      text-transform: uppercase; color: var(--or-texte); display: block; margin-bottom: 0.8rem;
     }
     .partie-titre {
       font-family: 'Cormorant Garamond', serif;
@@ -149,7 +149,7 @@
     }
     .section-num {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.2em;
-      color: var(--or); margin-right: 0.6rem;
+      color: var(--or-texte); margin-right: 0.6rem;
     }
 
     /* ── CORPS DE TEXTE ── */
@@ -162,7 +162,7 @@
       text-underline-offset: 3px;
       transition: color 0.2s;
     }
-    .conteneur p a:hover { color: var(--or); }
+    .conteneur p a:hover { color: var(--or-texte); }
 
     blockquote {
       margin: 2rem 0;
@@ -192,7 +192,7 @@
     .liste-points li::before {
       content: '·';
       position: absolute; left: 0.5rem;
-      color: var(--or); font-size: 1.2rem; line-height: 1;
+      color: var(--or-texte); font-size: 1.2rem; line-height: 1;
     }
 
     /* ── CITATION MISE EN AVANT ── */
@@ -213,7 +213,7 @@
     .citation-forte .source {
       display: block; margin-top: 1rem;
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.2em;
-      text-transform: uppercase; color: var(--or);
+      text-transform: uppercase; color: var(--or-texte);
     }
 
     /* ── CONCLUSION ── */
@@ -233,14 +233,14 @@
     .conclusion .mot-cle {
       display: inline-block;
       font-family: 'Cinzel', serif; font-size: 1.1rem; letter-spacing: 0.2em;
-      color: var(--or); margin-top: 2rem;
+      color: var(--or-texte); margin-top: 2rem;
     }
 
     /* ── RÉFÉRENCES ── */
     .references { background: #f0ece0; padding: 3rem 2.5rem; margin-top: 3rem; }
     .references h3 {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.25em;
-      text-transform: uppercase; color: var(--or); margin-bottom: 2rem;
+      text-transform: uppercase; color: var(--or-texte); margin-bottom: 2rem;
       border: none; padding: 0;
     }
     .ref-groupe { margin-bottom: 2rem; }
@@ -250,7 +250,7 @@
       padding-bottom: 0.4rem; border-bottom: 1px solid rgba(107,92,69,0.2);
     }
     .ref-auteur { font-weight: 500; color: var(--encre); }
-    .ref-annee { color: var(--or); font-size: 0.9rem; }
+    .ref-annee { color: var(--or-texte); font-size: 0.9rem; }
     .ref-titre { font-style: italic; color: var(--terre); }
     .ref-item { margin-bottom: 0.4rem; font-size: 0.95rem; }
     .ref-contexte { color: var(--terre); font-size: 0.9rem; font-style: italic; }
@@ -264,7 +264,7 @@
       font-family: 'Cinzel', serif; font-size: 1rem; letter-spacing: 0.2em; color: var(--or);
       margin-bottom: 0.5rem;
     }
-    .pied-sous { font-size: 0.85rem; opacity: 0.4; font-style: italic; }
+    .pied-sous { font-size: 0.85rem; opacity: 0.92; font-style: italic; }
     .pied-lien {
       display: inline-block; margin-top: 1.5rem;
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.2em;
@@ -465,7 +465,7 @@
     <blockquote class="apparaitre" style="margin-top:2rem; background:var(--parchemin);">
       <p>« Si vous êtes poète, vous verrez clairement un nuage flotter dans cette feuille de papier. Sans nuage, il n'y a pas de pluie; sans pluie, les arbres ne peuvent pas pousser; et sans arbres, nous ne pouvons pas faire de papier. Le nuage est essentiel pour que le papier existe. »</p>
       <p>« Dans cette feuille, il y a aussi le bûcheron, le blé qui a nourri le bûcheron, ses parents, toute la chaîne du vivant, l'océan d'où vient la pluie. Inter-être signifie que tout inter-est — tout est tissé ensemble, tout se co-crée mutuellement, instant après instant. »</p>
-      <p style="margin-top:0.8rem; font-style:normal; font-size:0.85rem; color:var(--or); font-family:'Cinzel',serif; letter-spacing:0.15em;">Thich Nhat Hanh</p>
+      <p style="margin-top:0.8rem; font-style:normal; font-size:0.85rem; color:var(--or-texte); font-family:'Cinzel',serif; letter-spacing:0.15em;">Thich Nhat Hanh</p>
     </blockquote>
 
     <p class="apparaitre" style="margin-top:2rem;"><a href="ma-vie-numerique.html">Ma trajectoire</a> — des réseaux télématiques des années 1970 à la pratique du Zen — peut sembler un détour. Mais elle révèle une continuité profonde. Les réseaux technologiques m'ont appris la structure de l'interdépendance. La contemplation m'en a révélé l'essence.</p>
@@ -481,9 +481,9 @@
   <!-- FILS DU RÉSEAU -->
   <div class="conteneur" style="padding-top:0; text-align:center; font-style:italic; color:var(--terre); line-height:2;">
     <p class="apparaitre" style="color:var(--terre);">Ce texte est lui-même un nœud dans un réseau :<br>
-    <a href="Multimedia_et_reseaux_conviviaux.html" style="color:var(--or);">Multimédia et réseaux conviviaux</a> — le mémoire de 1996 où cette vision a pris racine<br>
-    <a href="ma-vie-numerique.html" style="color:var(--or);">Ma vie numérique</a> — le récit du chemin, du Portapak de 1972 jusqu'à l'IA<br>
-    <a href="CONVERGENCE_piece_theatre.html" style="color:var(--or);">CONVERGENCE</a> — le dialogue avec une intelligence artificielle, où l'inter-être se met en scène</p>
+    <a href="Multimedia_et_reseaux_conviviaux.html" style="color:var(--or-texte);">Multimédia et réseaux conviviaux</a> — le mémoire de 1996 où cette vision a pris racine<br>
+    <a href="ma-vie-numerique.html" style="color:var(--or-texte);">Ma vie numérique</a> — le récit du chemin, du Portapak de 1972 jusqu'à l'IA<br>
+    <a href="CONVERGENCE_piece_theatre.html" style="color:var(--or-texte);">CONVERGENCE</a> — le dialogue avec une intelligence artificielle, où l'inter-être se met en scène</p>
   </div>
 
   <!-- RÉFÉRENCES -->

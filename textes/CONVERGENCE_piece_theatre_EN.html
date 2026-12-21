@@ -23,7 +23,7 @@
       --encre: #1a1a1a;
       --gris: #555;
       --gris-clair: #888;
-      --or: #8b7355;
+      --or: #8b7355; --or-texte:#6f5a40;
       --or-clair: #c9a96e;
       --bleu-froid: #3a4a6b;
       --vert-jardin: #4a6741;
@@ -147,7 +147,7 @@
       font-size: 0.85rem;
       letter-spacing: 0.25em;
       text-transform: uppercase;
-      color: var(--or);
+      color: var(--or-texte);
       margin-bottom: 1.2em;
     }
 
@@ -175,7 +175,7 @@
       font-size: 0.8rem;
       letter-spacing: 0.35em;
       text-transform: uppercase;
-      color: var(--or);
+      color: var(--or-texte);
       display: block;
       margin-bottom: 0.5em;
     }
@@ -333,7 +333,7 @@
       font-size: 0.85rem;
       letter-spacing: 0.25em;
       text-transform: uppercase;
-      color: var(--or);
+      color: var(--or-texte);
       margin-bottom: 1.5em;
       text-align: center;
     }
@@ -359,7 +359,9 @@
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 600px) {
-      .titre-principal { font-size: 3rem; }
+      .couverture { padding: 60px 20px; }
+      .titre-principal { font-size: min(5.5rem, 7.4vw); margin-right: -0.3em; }
+      .acte-titre { font-size: 1.7rem; letter-spacing: 0.1em; }
       .contenu { padding: 0 15px 60px; }
       .note-mise-en-scene { padding: 25px 20px; }
       .note-auteur { padding: 30px 20px; }
@@ -1187,7 +1189,7 @@
         <br><br>
         The scene "Four days later" was added on July 6, 2026 — the very day the events it recounts (the silent videos in Safari, the investigation carried out together, and the English translation of this play) actually took place.
         <br><br>
-        English translation: 2026. The original French version is available <a href="CONVERGENCE_piece_theatre.html" style="color:var(--or);">here</a>.
+        English translation: 2026. The original French version is available <a href="CONVERGENCE_piece_theatre.html" style="color:var(--or-texte);">here</a>.
       </p>
     </div>
 

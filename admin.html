@@ -489,7 +489,7 @@
 
   function ajouterCollage() {
     const n = D.collages.length + 1;
-    D.collages.push({ numero: `PS — 00${n}`, titre: 'Nouveau collage', annee: 'circa 19xx', fichier: '', description: '' });
+    D.collages.push({ numero: `PS — ${String(n).padStart(3,'0')}`, titre: 'Nouveau collage', annee: 'circa 19xx', fichier: '', description: '' });
     chargerCollages();
   }
 

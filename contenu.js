@@ -26,7 +26,7 @@ const CONTENU = {
       "Santé",
       "Trajectoire intellectuelle"
     ],
-    "photo": "portraits/Serge2027.jpg"
+    "photo": "portraits/portrait.jpg"
   },
   "textes": [
     {
@@ -49,6 +49,13 @@ const CONTENU = {
       "extrait": "Ma vie n'est pas une ligne droite, mais un réseau. La carte de tous mes textes, reliés par leurs passerelles, leurs personnes et leurs thèmes : suivez Rosaire, Diane, le zen ou le Portapak d'un texte à l'autre.",
       "date": "La carte",
       "lien": "textes/la-vie-en-reseau.html"
+    },
+    {
+      "categorie": "Récits autobiographiques",
+      "titre": "Ma vie professionnelle",
+      "extrait": "Du Cégep Édouard-Montpetit en 1972 au même cégep, à la retraite, en 2010 : les médias avec les étudiants, le plein air, la télématique, le multimédia — une vie de travail entre les techniques et les gens.",
+      "date": "1972–2010",
+      "lien": "textes/ma-vie-professionnelle.html"
     },
     {
       "categorie": "Récits autobiographiques",
@@ -219,7 +226,7 @@ const CONTENU = {
   ],
   "collages": [
     {
-      "numero": "PS — 0013",
+      "numero": "PS — 013",
       "titre": "Poésie-Secours",
       "annee": "Entre 1981 et 1991",
       "fichier": "collages/PoesieSecours.jpeg",
@@ -288,28 +295,28 @@ const CONTENU = {
       "description": "L'existence est toujours là pour nous sortir du trou.\n\"This give existence purpose,\"  Friston said : \"Existence, mind you, not only life\""
     },
     {
-      "numero": "PS — 0010",
+      "numero": "PS — 010",
       "titre": "Je m'amuse est-ce moi-même",
       "annee": "Entre 1981 et 1991",
       "fichier": "collages/Je amuse est-ce moi-meme.jpeg",
       "description": "Vivre c'est s'amuser un peu… beaucoup… passionnément !"
     },
     {
-      "numero": "PS — 0011",
+      "numero": "PS — 011",
       "titre": "J'ai soif",
       "annee": "Entre 1981 et 1991",
       "fichier": "collages/J'Ai soif.jpg",
       "description": "Là où l'eau coule en silence."
     },
     {
-      "numero": "PS — 0012",
+      "numero": "PS — 012",
       "titre": "Simplicité de la vie",
       "annee": "Entre 1981 et 1991",
       "fichier": "collages/Pouvoir magique.jpg",
       "description": "Ne rien faire que l'essentiel!"
     },
     {
-      "numero": "PS — 0014",
+      "numero": "PS — 014",
       "titre": "L'artiste comme roi boiteux",
       "annee": "Entre 1981 et 1991",
       "fichier": "collages/Artiste roi boiteux.jpg",

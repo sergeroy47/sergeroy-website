@@ -24,7 +24,7 @@
       --sage: #8fa67e;
       --lin: #f2ead8;
       --parchemin: #faf6ee;
-      --or: #b8903a;
+      --or: #b8903a; --or-texte:#86621f;
       --ombre: rgba(28,26,20,0.08);
     }
     * { margin:0; padding:0; box-sizing:border-box; }
@@ -58,12 +58,12 @@
     .nav-retour {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.18em;
       text-transform: uppercase; color: var(--terre); text-decoration: none;
-      opacity: 0.8; transition: opacity 0.2s, color 0.2s;
+      opacity: 0.92; transition: opacity 0.2s, color 0.2s;
     }
     .nav-retour:hover { opacity: 1; color: var(--mousse); }
     .nav-categorie {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.25em;
-      text-transform: uppercase; color: var(--or);
+      text-transform: uppercase; color: var(--or-texte);
     }
 
     /* ── COVER ── */
@@ -131,7 +131,7 @@
     }
     .partie-num {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.3em;
-      text-transform: uppercase; color: var(--or); display: block; margin-bottom: 0.8rem;
+      text-transform: uppercase; color: var(--or-texte); display: block; margin-bottom: 0.8rem;
     }
     .partie-titre {
       font-family: 'Cormorant Garamond', serif;
@@ -150,7 +150,7 @@
     }
     .section-num {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.2em;
-      color: var(--or); margin-right: 0.6rem;
+      color: var(--or-texte); margin-right: 0.6rem;
     }
 
     /* ── BODY TEXT ── */
@@ -184,7 +184,7 @@
     .liste-points li::before {
       content: '·';
       position: absolute; left: 0.5rem;
-      color: var(--or); font-size: 1.2rem; line-height: 1;
+      color: var(--or-texte); font-size: 1.2rem; line-height: 1;
     }
 
     /* ── PULL QUOTE ── */
@@ -205,7 +205,7 @@
     .citation-forte .source {
       display: block; margin-top: 1rem;
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.2em;
-      text-transform: uppercase; color: var(--or);
+      text-transform: uppercase; color: var(--or-texte);
     }
 
     /* ── CONCLUSION ── */
@@ -225,14 +225,14 @@
     .conclusion .mot-cle {
       display: inline-block;
       font-family: 'Cinzel', serif; font-size: 1.1rem; letter-spacing: 0.2em;
-      color: var(--or); margin-top: 2rem;
+      color: var(--or-texte); margin-top: 2rem;
     }
 
     /* ── REFERENCES ── */
     .references { background: #f0ece0; padding: 3rem 2.5rem; margin-top: 3rem; }
     .references h3 {
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.25em;
-      text-transform: uppercase; color: var(--or); margin-bottom: 2rem;
+      text-transform: uppercase; color: var(--or-texte); margin-bottom: 2rem;
       border: none; padding: 0;
     }
     .ref-groupe { margin-bottom: 2rem; }
@@ -242,7 +242,7 @@
       padding-bottom: 0.4rem; border-bottom: 1px solid rgba(107,92,69,0.2);
     }
     .ref-auteur { font-weight: 500; color: var(--encre); }
-    .ref-annee { color: var(--or); font-size: 0.9rem; }
+    .ref-annee { color: var(--or-texte); font-size: 0.9rem; }
     .ref-titre { font-style: italic; color: var(--terre); }
     .ref-item { margin-bottom: 0.4rem; font-size: 0.95rem; }
     .ref-contexte { color: var(--terre); font-size: 0.9rem; font-style: italic; }
@@ -256,7 +256,7 @@
       font-family: 'Cinzel', serif; font-size: 1rem; letter-spacing: 0.2em; color: var(--or);
       margin-bottom: 0.5rem;
     }
-    .pied-sous { font-size: 0.85rem; opacity: 0.4; font-style: italic; }
+    .pied-sous { font-size: 0.85rem; opacity: 0.92; font-style: italic; }
     .pied-lien {
       display: inline-block; margin-top: 1.5rem;
       font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.2em;
@@ -457,7 +457,7 @@
     <blockquote class="apparaitre" style="margin-top:2rem; background:var(--parchemin);">
       <p>"If you are a poet, you will see clearly that there is a cloud floating in this sheet of paper. Without a cloud, there will be no rain; without rain, the trees cannot grow; and without trees, we cannot make paper. The cloud is essential for the paper to exist."</p>
       <p>"In this sheet there is also the logger, the wheat that fed the logger, his parents, the whole chain of the living, the ocean the rain comes from. Interbeing means that everything inter-is — everything is woven together, everything co-creates everything else, moment after moment."</p>
-      <p style="margin-top:0.8rem; font-style:normal; font-size:0.85rem; color:var(--or); font-family:'Cinzel',serif; letter-spacing:0.15em;">Thich Nhat Hanh</p>
+      <p style="margin-top:0.8rem; font-style:normal; font-size:0.85rem; color:var(--or-texte); font-family:'Cinzel',serif; letter-spacing:0.15em;">Thich Nhat Hanh</p>
     </blockquote>
 
     <p class="apparaitre" style="margin-top:2rem;">My trajectory — from the telematic networks of the 1970s to the practice of Zen — may look like a detour. But it reveals a deep continuity. Technological networks taught me the structure of interdependence. Contemplation revealed its essence.</p>

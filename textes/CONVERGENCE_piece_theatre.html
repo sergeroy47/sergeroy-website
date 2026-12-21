@@ -22,7 +22,7 @@
       --encre: #1a1a1a;
       --gris: #555;
       --gris-clair: #888;
-      --or: #8b7355;
+      --or: #8b7355; --or-texte:#6f5a40;
       --or-clair: #c9a96e;
       --bleu-froid: #3a4a6b;
       --vert-jardin: #4a6741;
@@ -146,7 +146,7 @@
       font-size: 0.85rem;
       letter-spacing: 0.25em;
       text-transform: uppercase;
-      color: var(--or);
+      color: var(--or-texte);
       margin-bottom: 1.2em;
     }
 
@@ -174,7 +174,7 @@
       font-size: 0.8rem;
       letter-spacing: 0.35em;
       text-transform: uppercase;
-      color: var(--or);
+      color: var(--or-texte);
       display: block;
       margin-bottom: 0.5em;
     }
@@ -332,7 +332,7 @@
       font-size: 0.85rem;
       letter-spacing: 0.25em;
       text-transform: uppercase;
-      color: var(--or);
+      color: var(--or-texte);
       margin-bottom: 1.5em;
       text-align: center;
     }
@@ -358,7 +358,9 @@
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 600px) {
-      .titre-principal { font-size: 3rem; }
+      .couverture { padding: 60px 20px; }
+      .titre-principal { font-size: min(5.5rem, 7.4vw); margin-right: -0.3em; }
+      .acte-titre { font-size: 1.7rem; letter-spacing: 0.1em; }
       .contenu { padding: 0 15px 60px; }
       .note-mise-en-scene { padding: 25px 20px; }
       .note-auteur { padding: 30px 20px; }
@@ -1191,9 +1193,9 @@
     <!-- FILS DU RÉSEAU -->
     <div style="text-align:center; margin:50px 20px 20px; font-style:italic; color:var(--gris); line-height:2;">
       Ce dialogue a des racines, et un récit :<br>
-      <a href="Multimedia_et_reseaux_conviviaux.html" style="color:var(--or);">Multimédia et réseaux conviviaux</a> — le mémoire de 1996 qui rêvait déjà de réseaux au service des personnes<br>
-      <a href="Des_reseaux_dans_des_reseaux_INTEREXISTENCE.html" style="color:var(--or);">Des réseaux dans des réseaux — INTEREXISTENCE</a> — de la cybernétique à la contemplation, l'inter-être qui sous-tend ce dialogue<br>
-      <a href="ma-vie-numerique.html" style="color:var(--or);">Ma vie numérique</a> — le chemin qui mène du Portapak de 1972 jusqu'à cette conversation
+      <a href="Multimedia_et_reseaux_conviviaux.html" style="color:var(--or-texte);">Multimédia et réseaux conviviaux</a> — le mémoire de 1996 qui rêvait déjà de réseaux au service des personnes<br>
+      <a href="Des_reseaux_dans_des_reseaux_INTEREXISTENCE.html" style="color:var(--or-texte);">Des réseaux dans des réseaux — INTEREXISTENCE</a> — de la cybernétique à la contemplation, l'inter-être qui sous-tend ce dialogue<br>
+      <a href="ma-vie-numerique.html" style="color:var(--or-texte);">Ma vie numérique</a> — le chemin qui mène du Portapak de 1972 jusqu'à cette conversation
     </div>
 
   </div>

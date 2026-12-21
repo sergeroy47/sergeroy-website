@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Serge Roy — Espace de mémoire, de création et de contemplation</title>
-<meta name="description" content="Le site de Serge Roy : textes et réflexions sur la contemplation et la technologie, photographies de trente ans de jardinage, collages Poésie-Secours, balados et vidéos.">
+<meta name="description" content="Le site de Serge Roy : textes et réflexions sur la contemplation et la technologie, photographies de quarante ans de jardinage, collages Poésie-Secours, balados et vidéos.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sergeroy.ca/">
 <meta property="og:title" content="Serge Roy — Espace de mémoire, de création et de contemplation">
@@ -141,7 +141,7 @@
   .filtre{font-family:var(--sans);font-size:15.5px;font-weight:500;color:var(--texte);background:var(--papier);border:1.5px solid var(--trait);border-radius:999px;padding:9px 18px;cursor:pointer;transition:all .2s;}
   .filtre:hover{border-color:var(--mousse);color:var(--mousse);}
   .filtre.actif{background:var(--mousse);border-color:var(--mousse);color:#fff;}
-  .filtre .n{opacity:0.6;margin-left:6px;font-weight:400;}
+  .filtre .n{opacity:0.85;margin-left:6px;font-weight:400;}
   .textes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
   .texte{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--papier);border:1px solid var(--trait);border-radius:var(--rayon);padding:28px 28px 24px;transition:border-color .25s,box-shadow .25s,transform .25s;}
   .texte-cat{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--mousse);margin-bottom:14px;}
@@ -248,7 +248,7 @@
   .video-cat{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--or-clair);margin:16px 0 6px;}
   .video-titre{font-family:var(--serif);font-size:24px;line-height:1.2;color:var(--parchemin);margin-bottom:8px;}
   .video-desc{font-size:16px;line-height:1.55;color:rgba(247,241,227,0.65);}
-  .video-date{font-family:var(--sans);font-size:14px;color:rgba(212,173,92,0.7);margin-top:10px;}
+  .video-date{font-family:var(--sans);font-size:14px;color:rgba(212,173,92,0.9);margin-top:10px;}
 
   /* ── CONTACT ── */
   #contact{background:var(--parchemin);text-align:center;padding:130px 0;}
@@ -515,7 +515,7 @@
     <div class="entete reveal">
       <div class="surtitre">Photographies</div>
       <h2>Le regard <em>sur le monde</em>.</h2>
-      <p>Le jardin, les saisons, les instants — une contemplation photographique sur trente ans. Cliquez sur une photo pour l'agrandir.</p>
+      <p>Le jardin, les saisons, les instants — une contemplation photographique sur quarante ans. Cliquez sur une photo pour l'agrandir.</p>
     </div>
     <div class="mosaique" id="galerie-grille"></div>
     <div class="galerie-appel reveal">
@@ -699,7 +699,7 @@
   </div>
 </div>
 
-<script src="contenu.js?v=20261110e"></script>
+<script src="contenu.js?v=20261221a"></script>
 <script>
 /*
  * Boucle silencieuse — animation canvas
@@ -988,7 +988,7 @@
   const portes = [
     { verbe: 'Lire', desc: 'Récits de vie, mémoire familiale et réflexions.', compte: nb(D.textes.length) + ' textes', lien: '#textes',
       img: 'portraits/SergeReveur.jpg' },
-    { verbe: 'Regarder', desc: 'Le jardin, les saisons, la famille : trente ans de photos.', compte: 'Photos et galeries', lien: '#galerie',
+    { verbe: 'Regarder', desc: 'Le jardin, les saisons, la famille : quarante ans de photos.', compte: 'Photos et galeries', lien: '#galerie',
       img: (D.photos.find(p => p.fichier) || {}).fichier },
     { verbe: 'Créer', desc: 'Les collages Poésie-Secours, dessins et calligraphies.', compte: nb((D.collages || []).length) + ' collages', lien: '#collages',
       img: ((D.collages || []).find(c => c.fichier) || {}).fichier },
@@ -1193,10 +1193,15 @@
         <div class="balado-meta">${b.date} <span id="duree-${i}"></span></div>
       </div>
       ${b.description ? `<div class="balado-desc">${b.description}</div>` : ''}
-      <audio controls preload="metadata" id="audio-${i}"><source src="${b.fichier}" type="audio/mp4">Votre navigateur ne supporte pas la lecture audio.</audio>`;
+      <audio controls preload="none" id="audio-${i}"><source src="${b.fichier}" type="audio/mp4">Votre navigateur ne supporte pas la lecture audio.</audio>`;
     $('balados-liste').appendChild(div);
     const audio = $('audio-' + i);
     audio.addEventListener('loadedmetadata', () => { $('duree-' + i).textContent = '· ' + formatDuree(audio.duration); });
+    // Rien n'est téléchargé avant que l'on approche des balados (économie de données)
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver(es => { if (es[0].isIntersecting) { audio.preload = 'metadata'; obs.disconnect(); } }, { rootMargin: '600px' });
+      obs.observe(div);
+    } else audio.preload = 'metadata';
     // Un seul balado à la fois
     audio.addEventListener('play', () => document.querySelectorAll('audio').forEach(a => { if (a !== audio) a.pause(); }));
   });
