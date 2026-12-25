@@ -389,11 +389,6 @@ const GALERIES = [
         "description": ""
       },
       {
-        "fichier": "noemie/profil.jpg",
-        "legende": "De profil",
-        "description": ""
-      },
-      {
         "fichier": "noemie/feuilles.jpg",
         "legende": "Dans les feuilles",
         "description": ""
