@@ -502,6 +502,16 @@ const GALERIES = [
         "fichier": "noemie/anniversaire-2026-illustre.jpg",
         "legende": "On souffle les bougies — portrait retravaillé",
         "description": ""
+      },
+      {
+        "fichier": "noemie/avec-diane-illustre.jpg",
+        "legende": "Noémie et sa mère, Diane",
+        "description": "Portrait retravaillé."
+      },
+      {
+        "fichier": "noemie/avec-liam-noel-2026.jpg",
+        "legende": "Noémie et son fils, Liam",
+        "description": "Noël 2026."
       }
     ]
   },
@@ -956,6 +966,26 @@ const GALERIES = [
         "fichier": "colette/colette-51.jpg",
         "legende": "Colette, le jour de ses 79 ans",
         "description": ""
+      },
+      {
+        "fichier": "colette/colette-52.jpg",
+        "legende": "Portrait au chandail brun",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-53.jpg",
+        "legende": "Portrait au chandail crème",
+        "description": ""
+      },
+      {
+        "fichier": "colette/colette-54.jpg",
+        "legende": "La jeunesse et l'âge, chacune dans les pensées de l'autre",
+        "description": "Montage."
+      },
+      {
+        "fichier": "colette/colette-55.jpg",
+        "legende": "Devant le miroir",
+        "description": "Portrait retravaillé."
       }
     ]
   },
