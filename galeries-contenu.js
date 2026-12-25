@@ -364,11 +364,6 @@ const GALERIES = [
         "description": ""
       },
       {
-        "fichier": "noemie/portrait-bleu.jpg",
-        "legende": "Portrait sur fond bleu",
-        "description": ""
-      },
-      {
         "fichier": "noemie/yeux.jpg",
         "legende": "Les yeux",
         "description": ""
@@ -379,18 +374,8 @@ const GALERIES = [
         "description": ""
       },
       {
-        "fichier": "noemie/deux-portraits.jpg",
-        "legende": "Deux portraits",
-        "description": ""
-      },
-      {
         "fichier": "noemie/foulard.jpg",
         "legende": "Le foulard rouge",
-        "description": ""
-      },
-      {
-        "fichier": "noemie/portrait-gris.jpg",
-        "legende": "Portrait en gris",
         "description": ""
       },
       {
@@ -471,11 +456,6 @@ const GALERIES = [
       {
         "fichier": "noemie/avec-liam.jpg",
         "legende": "Avec Liam, 2013",
-        "description": ""
-      },
-      {
-        "fichier": "noemie/18-30-ans.jpg",
-        "legende": "De 18 à 30 ans",
         "description": ""
       },
       {
