@@ -81,8 +81,8 @@ const GALERIES = [
       },
       {
         "fichier": "photos/jardin-hiver.jpg",
-        "legende": "Jardin d'hiver",
-        "description": "Le jardin sous la neige. Deux photos réunies en une seule image : le ciel, les arbres et la haie vus d'en haut ; la table enneigée et les traces de pas vues du sol."
+        "legende": "Jardin d'hiver — décembre 2026",
+        "description": "L'hiver 2026 s'est fait attendre. Première vraie bordée de neige, le 29 décembre."
       }
     ]
   },
