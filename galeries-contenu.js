@@ -1523,6 +1523,106 @@ const GALERIES = [
         "fichier": "amis/francois-marie-journal.jpg",
         "legende": "François-Marie Bertrand, peintre",
         "description": "François-Marie et Jean-François sont deux amis rencontrés au cégep Édouard-Montpetit dans les années 70 : François-Marie, peintre, et Jean-François, musicien."
+      },
+      {
+        "fichier": "amis/vin-de-mai-01.jpg",
+        "legende": "Le vin de mai",
+        "description": "Nous avons souvent fêté le vin de mai avec nos amies et amis. Le vin de mai est un vin blanc aromatisé à l'aspérule odorante, une petite plante qui pousse dans le jardin."
+      },
+      {
+        "fichier": "amis/vin-de-mai-02.jpg",
+        "legende": "L'aspérule odorante du jardin — mai 2004",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-03.jpg",
+        "legende": "Vin de mai 2003 — au jardin",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-04.jpg",
+        "legende": "Vin de mai 2003 — entre amis, au jardin",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-05.jpg",
+        "legende": "Diane — vin de mai 2003",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-06.jpg",
+        "legende": "Jean-François — vin de mai 2003",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-07.jpg",
+        "legende": "Monique — vin de mai 2003",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-08.jpg",
+        "legende": "Jean-François et Serge — vin de mai 2003",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-09.jpg",
+        "legende": "Gervais et Claude — vin de mai 2003",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-10.jpg",
+        "legende": "Serge Choinière — vin de mai 2004",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-11.jpg",
+        "legende": "Jean-François — vin de mai 2004",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-12.jpg",
+        "legende": "François-Marie — vin de mai 2007",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-13.jpg",
+        "legende": "François-Marie et Jean-François — vin de mai 2012",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-14.jpg",
+        "legende": "François-Marie et Jean-François — vin de mai 2012",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-15.jpg",
+        "legende": "François-Marie et Jean-François — vin de mai 2012",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-16.jpg",
+        "legende": "Jean-François — vin de mai 2012",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-17.jpg",
+        "legende": "Monique et Diane — vin de mai 2012",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-18.jpg",
+        "legende": "Monique — vin de mai 2013",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-19.jpg",
+        "legende": "Vin de mai 2017 — les verres sont prêts",
+        "description": ""
+      },
+      {
+        "fichier": "amis/vin-de-mai-20.jpg",
+        "legende": "Vin de mai 2017 — entre amis",
+        "description": ""
       }
     ]
   },
