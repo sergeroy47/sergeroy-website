@@ -1590,16 +1590,6 @@ const GALERIES = [
         "description": ""
       },
       {
-        "fichier": "amis/vin-de-mai-14.jpg",
-        "legende": "François-Marie et Jean-François — vin de mai 2012",
-        "description": ""
-      },
-      {
-        "fichier": "amis/vin-de-mai-15.jpg",
-        "legende": "François-Marie et Jean-François — vin de mai 2012",
-        "description": ""
-      },
-      {
         "fichier": "amis/vin-de-mai-16.jpg",
         "legende": "Jean-François — vin de mai 2012",
         "description": ""
