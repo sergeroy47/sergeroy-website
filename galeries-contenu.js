@@ -1508,6 +1508,11 @@ const GALERIES = [
         "fichier": "amis/willjohn-samourai.jpg",
         "legende": "Le samouraï de WillJohn",
         "description": "L'une des deux statues que WillJohn m'a léguées un peu avant sa mort ; l'autre est le Zen Frog, dans mon jardin.\n\nJ'ai fait du tai-chi avec lui pendant vingt-cinq ans. Comme moi, il avait eu une jeunesse un peu folle, mais il avait complètement arrêté de consommer depuis de nombreuses années. Par le tai-chi et par cette exubérance, nous étions proches — en plus de notre petit côté artiste.\n\nDepuis que je l'ai connu, il a toujours porté une queue de cheval tressée."
+      },
+      {
+        "fichier": "amis/claude-et-gervais.jpg",
+        "legende": "Mes amis Claude et Gervais dans mon jardin",
+        "description": "Nous nous sommes connus dans une formation en informatique et sommes restés amis à cause de la bière Boréale et de notre amour de la vie."
       }
     ]
   },
