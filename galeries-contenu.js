@@ -78,6 +78,11 @@ const GALERIES = [
         "fichier": "photos/Colettejardin.jpg",
         "legende": "Espace de méditation et de création",
         "description": "Colette écrit, peint à la table du jardin. Les iris violets en fleur, les arbres matures qui dessinent un écrin de verdure — le jardin est devenu un véritable espace de vie créatrice."
+      },
+      {
+        "fichier": "photos/jardin-hiver.jpg",
+        "legende": "Jardin d'hiver",
+        "description": "Le jardin sous la neige. Deux photos réunies en une seule image : le ciel, les arbres et la haie vus d'en haut ; la table enneigée et les traces de pas vues du sol."
       }
     ]
   },
