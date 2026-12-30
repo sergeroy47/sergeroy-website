@@ -966,6 +966,11 @@ const GALERIES = [
         "fichier": "colette/colette-55.jpg",
         "legende": "Devant le miroir",
         "description": "Portrait retravaillé."
+      },
+      {
+        "fichier": "colette/colette-56.jpg",
+        "legende": "Colette maquillée, vers 1981",
+        "description": "C'est une photo que j'ai prise de Colette, qui s'était maquillée, vers 1981. La plume et le point rouge ont été ajoutés, comme dans un collage."
       }
     ]
   },
@@ -1513,6 +1518,11 @@ const GALERIES = [
         "fichier": "amis/claude-et-gervais.jpg",
         "legende": "Mes amis Claude et Gervais dans mon jardin",
         "description": "Nous nous sommes connus dans une formation en informatique et sommes restés amis à cause de la bière Boréale et de notre amour de la vie."
+      },
+      {
+        "fichier": "amis/francois-marie-journal.jpg",
+        "legende": "François-Marie Bertrand, peintre",
+        "description": "François-Marie et Jean-François sont deux amis rencontrés au cégep Édouard-Montpetit dans les années 70 : François-Marie, peintre, et Jean-François, musicien."
       }
     ]
   },
