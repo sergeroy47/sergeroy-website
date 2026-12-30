@@ -360,10 +360,10 @@ const CONTENU = {
   },
   "balados": [
     {
-      "titre": "Trente-cinq ans pour habiter son corps",
-      "description": "",
+      "titre": "Quarante-cinq ans pour habiter son corps",
+      "description": "Taï-chi depuis 1981, zen depuis 2010 : un parcours en six étapes. Voix créées par intelligence artificielle. Musique : « Si calme », de Jean-François Jarry.",
       "date": "2026",
-      "fichier": "balados/Trente-cinq_ans_pour_habiter_son_corps.m4a"
+      "fichier": "balados/Quarante-cinq_ans_pour_habiter_son_corps.m4a"
     },
     {
       "titre": "Lâcher le contrôle pour habiter son corps",
