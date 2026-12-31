@@ -80,6 +80,11 @@ const GALERIES = [
         "description": "Colette écrit, peint à la table du jardin. Les iris violets en fleur, les arbres matures qui dessinent un écrin de verdure — le jardin est devenu un véritable espace de vie créatrice."
       },
       {
+        "fichier": "photos/maison-aquarelle-2014.jpg",
+        "legende": "La maison à l'automne — octobre 2014",
+        "description": "Le côté droit de la maison, couvert de vigne aux couleurs d'automne. Une photo du 6 octobre 2014, transformée en aquarelle avec l'application Waterlogue."
+      },
+      {
         "fichier": "photos/jardin-hiver.jpg",
         "legende": "Jardin d'hiver — décembre 2026",
         "description": "L'hiver 2026 s'est fait attendre. Première vraie bordée de neige, le 29 décembre."
@@ -90,14 +95,9 @@ const GALERIES = [
         "description": "Le jardin devant la maison sous la neige, le 30 décembre. L'auto dans l'entrée est une Communauto : nous n'avons pas d'auto, nous faisons de l'autopartage."
       },
       {
-        "fichier": "photos/maison-aquarelle-2014.jpg",
-        "legende": "La maison à l'automne — octobre 2014",
-        "description": "Le côté droit de la maison, couvert de vigne aux couleurs d'automne. Une photo du 6 octobre 2014, transformée en aquarelle avec l'application Waterlogue."
-      },
-      {
         "fichier": "photos/maison-dessinee-2018.jpg",
         "legende": "La maison — novembre 2018",
-        "description": "La maison à la fin de l'automne, transformée en dessin à partir d'une photo."
+        "description": "La maison en hiver, transformée en dessin à partir d'une photo."
       }
     ]
   },
